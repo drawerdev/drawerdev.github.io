@@ -1,0 +1,152 @@
+/* drawerdev.github.io
+   Plain CSS for old browsers (Android 2.x-7 stock browser, old Firefox).
+   No custom properties, no grid, no web fonts. Newer browsers get dark mode. */
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #1a1a1a;
+  font-family: sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.wrap {
+  max-width: 44em;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+a { color: #0b57a4; }
+a:visited { color: #5a3a9a; }
+
+h1, h2, h3 { line-height: 1.25; }
+h1 { font-size: 1.9em; margin: 0; }
+h2 {
+  font-size: 1.35em;
+  margin: 2em 0 0.6em;
+  padding-bottom: 0.2em;
+  border-bottom: 2px solid #1a1a1a;
+}
+h3 { font-size: 1.1em; margin: 1.5em 0 0.4em; }
+
+/* Header */
+.top {
+  border-bottom: 1px solid #cccccc;
+  padding: 12px 0;
+  overflow: hidden; /* clear floats */
+}
+.top .name {
+  float: left;
+  font-weight: bold;
+  font-size: 1.15em;
+  color: #1a1a1a;
+  text-decoration: none;
+}
+.top .lang {
+  float: right;
+  font-size: 0.95em;
+}
+
+.lead { padding: 1.5em 0 0.5em; }
+.lead .tagline {
+  font-size: 1.25em;
+  margin: 0.3em 0 0.8em;
+}
+
+/* Sections */
+ul, ol { padding-left: 1.4em; }
+li { margin: 0.25em 0; }
+
+.apps { list-style: none; padding: 0; margin: 0; }
+.apps li {
+  border: 1px solid #cccccc;
+  padding: 10px 12px;
+  margin: 0 0 10px;
+}
+.apps .app-name { font-weight: bold; font-size: 1.1em; }
+.apps .meta { color: #555555; font-size: 0.92em; }
+
+.status {
+  display: inline-block;
+  font-size: 0.8em;
+  padding: 0 6px;
+  border: 1px solid #8a6d00;
+  color: #6b5400;
+  background: #fff6d6;
+  vertical-align: middle;
+}
+
+.note {
+  border-left: 4px solid #b3261e;
+  background: #fbeeed;
+  padding: 8px 12px;
+  margin: 1em 0;
+}
+
+.todo { color: #6b5400; }
+
+code, pre {
+  font-family: monospace;
+  font-size: 0.95em;
+  background: #f2f2f2;
+}
+code { padding: 0 3px; word-wrap: break-word; }
+pre {
+  padding: 8px 10px;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+/* Hash table: scrolls sideways inside its own box on narrow screens */
+.table-box {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.92em;
+}
+th, td {
+  border: 1px solid #bbbbbb;
+  padding: 6px 8px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: #eeeeee; }
+td.hash { font-family: monospace; word-break: break-all; }
+
+.foot {
+  margin-top: 3em;
+  padding: 1em 0 2em;
+  border-top: 1px solid #cccccc;
+  color: #555555;
+  font-size: 0.9em;
+}
+
+/* Dark mode for browsers that know it; old browsers ignore this block. */
+@media (prefers-color-scheme: dark) {
+  body { background: #121212; color: #e6e6e6; }
+  a { color: #8cb8f0; }
+  a:visited { color: #c0a6ec; }
+  h2 { border-bottom-color: #e6e6e6; }
+  .top { border-bottom-color: #3a3a3a; }
+  .top .name { color: #e6e6e6; }
+  .apps li { border-color: #3a3a3a; }
+  .apps .meta, .foot { color: #a8a8a8; }
+  .status { color: #f0d27a; background: #2e2610; border-color: #8a6d00; }
+  .todo { color: #f0d27a; }
+  .note { background: #2b1614; border-left-color: #e0645a; }
+  code, pre { background: #222222; }
+  th { background: #262626; }
+  th, td { border-color: #444444; }
+  .foot { border-top-color: #3a3a3a; }
+}

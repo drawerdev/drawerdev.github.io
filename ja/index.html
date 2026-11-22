@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>drawerdev — 古い Android のためのアプリ</title>
+<meta name="description" content="drawerdev は古い Android のためのアプリを作っています。Mataoto・Mataoto Lite・Kurakagi・HauntChat。入手の案内、SHA-256、支援。">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" hreflang="en" href="https://drawerdev.github.io/">
+<link rel="alternate" hreflang="ja" href="https://drawerdev.github.io/ja/">
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <a class="name" href="index.html">drawerdev</a>
+    <span class="lang"><a href="../index.html" hreflang="en" lang="en">English</a> | <strong>日本語</strong></span>
+  </div>
+</div>
+
+<div class="wrap">
+
+<div class="lead">
+  <h1>古い Android のためのアプリを作っています</h1>
+  <p class="tagline">大手のアプリやブラウザに切り捨てられた端末でも、今のアプリとして使えるように。</p>
+  <p>Android 2.1 から動くアプリもあります。対応が切られ始めた Android 8〜10 の端末でも軽く動きます。</p>
+  <p>どのアプリでも約束すること:</p>
+  <ul>
+    <li>アプリの中に広告と追跡を入れません。</li>
+    <li>ソースを公開します。</li>
+    <li>自分の端末で使う機能は、お金を払わなくても使えます。</li>
+  </ul>
+  <p>目次: <a href="#apps">アプリ</a> · <a href="#download">入手のしかた</a> · <a href="#checksums">SHA-256 の表</a> · <a href="#report">問題の報告</a> · <a href="#support">支援</a></p>
+</div>
+
+<h2 id="apps">アプリ</h2>
+<ul class="apps">
+  <li>
+    <span class="app-name">Mataoto</span> <span class="status">ベータ</span><br>
+    古い Android を、眺めて楽しい音楽専用機に。ホーム画面としても使えます。<br>
+    <span class="meta">Android 5.0 以上 · 公式サイト: <a href="https://mataoto.netlify.app/">mataoto.netlify.app</a> · GitHub での公開: 準備中</span>
+  </li>
+  <li>
+    <span class="app-name">Mataoto Lite</span> <span class="status">1.0.0</span><br>
+    Mataoto の軽量版。<br>
+    <span class="meta">Android 2.1 以上 · 詳しくは <a href="https://mataoto.netlify.app/#lite">Mataoto のサイト</a> · 入手: <a href="https://github.com/drawerdev/mataotolite/releases">GitHub の Releases</a></span>
+  </li>
+  <li>
+    <span class="app-name">Kurakagi</span> <span class="status">1.1.0</span><br>
+    オフラインで使える 2 段階認証（TOTP）のアプリ。<br>
+    <span class="meta">Android 2.1 以上 · 入手: <a href="https://github.com/drawerdev/kurakagi/releases">GitHub の Releases</a></span>
+  </li>
+  <li>
+    <span class="app-name">HauntChat</span> <span class="status">準備中</span><br>
+    古い端末でも使える AI チャット。Android 2.3〜4.4 は PC で動かす中継を通して使います。<br>
+    <span class="meta">Android 2.3 以上</span>
+  </li>
+</ul>
+<p>ライセンスはどれも GPL-3.0-or-later です。</p>
+
+<h2 id="download">入手のしかた</h2>
+
+<div class="note">
+  <strong>公式の入手先は、このサイトと各アプリの GitHub のリポジトリだけです</strong>（Mataoto は公式サイトも）。
+  ほかの場所から入れたものは偽物の可能性があります。<a href="#checksums">下の表</a>の SHA-256 と照らし合わせてください。
+</div>
+
+<p>APK は各リポジトリの GitHub の Releases に置きます: <a href="https://github.com/drawerdev/mataotolite/releases">Mataoto Lite</a>・<a href="https://github.com/drawerdev/kurakagi/releases">Kurakagi</a>。ほかのアプリは <span class="status">準備中</span></p>
+
+<h3 id="old">Android 2.x〜4.x の方</h3>
+<p>古い端末は、このサイトを含め、今の HTTPS のサイトを開けないことが多いです。PC や別のスマホで APK を保存して、端末へ送ってください。</p>
+<ol>
+  <li>PC や別のスマホで、アプリの GitHub の Releases から APK を保存します。</li>
+  <li>PC で SHA-256 を確かめます（<a href="#verify">下を参照</a>）。</li>
+  <li>APK を古い端末へ送ります。方法は次のどれか:
+    <ul>
+      <li>USB ケーブル（端末の内部ストレージへコピー）</li>
+      <li>SD カード</li>
+      <li>Bluetooth</li>
+    </ul>
+  </li>
+  <li>古い端末の「設定 → セキュリティ」（または「アプリケーション」）で「提供元不明のアプリ」を許可します。</li>
+  <li>ファイルマネージャーや「ダウンロード」のアプリで APK を開き、インストールします。</li>
+  <li>インストールが済んだら、「提供元不明のアプリ」は元に戻してかまいません。</li>
+</ol>
+
+<h3 id="verify">PC で SHA-256 を確かめる</h3>
+<p>Windows（PowerShell）:</p>
+<pre>Get-FileHash .\app.apk -Algorithm SHA256</pre>
+<p>macOS・Linux（ターミナル）:</p>
+<pre>shasum -a 256 app.apk</pre>
+<p><code>app.apk</code> はファイル名に置き換えてください。出た値が<a href="#checksums">表</a>の「APK の SHA-256」と完全に一致すれば本物です。一致しなければインストールしないでください。</p>
+<p>詳しい方へ: 署名の証明書は <code>apksigner verify --print-certs app.apk</code>（Android SDK）か <code>keytool -printcert -jarfile app.apk</code>（Java）で表示し、SHA-256 の指紋を照らし合わせられます。</p>
+
+<h3 id="android5">Android 5〜7 の方</h3>
+<ul>
+  <li>最初から入っているブラウザでこのサイトや GitHub が開けないとき（証明書の警告が出るなど）は、Firefox で開いてみてください。</li>
+  <li>Firefox が無いときは、PC や別のスマホを使って <a href="#old">2.x〜4.x の手順</a>で入れてください。</li>
+  <li>Android 8 以降は「提供元不明のアプリ」の代わりに、初めて入れるときにブラウザやファイルマネージャーごとの許可を求められます。</li>
+</ul>
+
+<h2 id="checksums">SHA-256 の表</h2>
+<p>各 APK の SHA-256 と、署名の証明書の指紋（SHA-256）です。各リポジトリの Releases にも同じ値を書きます。</p>
+<div class="table-box">
+<table>
+  <tr><th>アプリ</th><th>版</th><th>APK の SHA-256</th><th>署名の証明書の SHA-256</th></tr>
+  <tr><td>Mataoto</td><td>—</td><td class="hash">準備中</td><td class="hash">準備中</td></tr>
+  <tr><td>Mataoto Lite</td><td>1.0.0</td><td class="hash">9f22d6aedc1b9323697079953515415fc00820804af7a583d71792410eac4348</td><td class="hash">f58099b39fb32fec46ee1f594a30ce1a204dd1a81dab204c2900a7483f2caf3a</td></tr>
+  <tr><td>Kurakagi</td><td>1.1.0</td><td class="hash">53b6d927e6c68adfd07c8ace922cb96ac889d95d2b086dd06843d2a89766e190</td><td class="hash">785ca5e499ee32482fc2f1eeee91b086311bad222e82c8a05ef52cac5e4f98a4</td></tr>
+  <tr><td>HauntChat</td><td>—</td><td class="hash">準備中</td><td class="hash">準備中</td></tr>
+</table>
+</div>
+<p>署名の証明書は、同じアプリなら版が変わっても同じです。違っていたら、drawerdev が作った APK ではありません。</p>
+
+<h2 id="report">問題の報告</h2>
+<p>問題の報告のしかたは 2 つあります。</p>
+<ol>
+  <li>アプリの GitHub のリポジトリの issues に、「動作の報告（Device report）」のひな形を使って書く。</li>
+  <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSf_zoyWq96qTkPaVP3LHtkUCGloQqXUa2P9kBcE_pbT9mfy3Q/viewform">報告のフォーム</a>を使う。全アプリ共通で、GitHub のアカウントは要りません。</li>
+</ol>
+<p>一部のアプリ（Kurakagi・HauntChat）は、「設定 → 情報」に「エラー報告をコピー」があります。それを報告に貼ってください。</p>
+<p>issues のページ:</p>
+<ul>
+  <li>Mataoto: <code>https://github.com/drawerdev/mataoto/issues</code> <span class="status">準備中</span></li>
+  <li>Mataoto Lite: <a href="https://github.com/drawerdev/mataotolite/issues">github.com/drawerdev/mataotolite/issues</a></li>
+  <li>Kurakagi: <a href="https://github.com/drawerdev/kurakagi/issues">github.com/drawerdev/kurakagi/issues</a></li>
+  <li>HauntChat: <code>https://github.com/drawerdev/hauntchat/issues</code> <span class="status">準備中</span></li>
+</ul>
+<p>GitHub のアカウントが無い方は、<a href="https://docs.google.com/forms/d/e/1FAIpQLSf_zoyWq96qTkPaVP3LHtkUCGloQqXUa2P9kBcE_pbT9mfy3Q/viewform">報告のフォーム</a>を使ってください。</p>
+<p>Android 4.4 以前では、フォームが開けないことがあります。そのときは、別のスマホか PC で <a href="../r/index.html">drawerdev.github.io/r</a> を開いてください。</p>
+<p>返事は GitHub かこのサイトでします。メールではしません。</p>
+<p>各アプリの README に、作者が確かめた機種の表と、利用者の報告の表があります。</p>
+
+<h2 id="support">支援</h2>
+<p>応援していただける方は、こちらからどうぞ。</p>
+<ul>
+  <li><a href="https://ofuse.me/drawerdev">OFUSE</a></li>
+  <li>GitHub Sponsors <span class="status">準備中</span></li>
+</ul>
+
+<div class="foot">
+  <p>drawerdev · <a href="../index.html" hreflang="en" lang="en">English</a></p>
+  <p>開発に AI を使っています。</p>
+</div>
+
+</div>
+</body>
+</html>

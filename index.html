@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>drawerdev — Apps for old Android phones</title>
+<meta name="description" content="drawerdev makes apps for old Android phones: Mataoto, Mataoto Lite, Kurakagi and HauntChat. Download guide, checksums and support.">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="en" href="https://drawerdev.github.io/">
+<link rel="alternate" hreflang="ja" href="https://drawerdev.github.io/ja/">
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <a class="name" href="index.html">drawerdev</a>
+    <span class="lang"><strong>English</strong> | <a href="ja/index.html" hreflang="ja" lang="ja">日本語</a></span>
+  </div>
+</div>
+
+<div class="wrap">
+
+<div class="lead">
+  <h1>Apps for old Android phones</h1>
+  <p class="tagline">Phones that big apps and browsers have left behind can still run apps that work today.</p>
+  <p>Some of these apps run on Android 2.1. They are also light enough for phones on Android 8–10 that are starting to lose support.</p>
+  <p>What every app here promises:</p>
+  <ul>
+    <li>No ads and no tracking inside the apps.</li>
+    <li>The source code is public.</li>
+    <li>Features that run on your own phone are free to use.</li>
+  </ul>
+  <p>Contents: <a href="#apps">Apps</a> · <a href="#download">Download</a> · <a href="#checksums">Checksums</a> · <a href="#report">Report a problem</a> · <a href="#support">Support</a></p>
+</div>
+
+<h2 id="apps">Apps</h2>
+<ul class="apps">
+  <li>
+    <span class="app-name">Mataoto</span> <span class="status">Beta</span><br>
+    Turn an old Android phone into a music player worth looking at. It can also be your home screen.<br>
+    <span class="meta">Android 5.0 or later · Official site: <a href="https://mataoto.netlify.app/">mataoto.netlify.app</a> · GitHub release: coming soon</span>
+  </li>
+  <li>
+    <span class="app-name">Mataoto Lite</span> <span class="status">1.0.0</span><br>
+    A lighter version of Mataoto.<br>
+    <span class="meta">Android 2.1 or later · Details: <a href="https://mataoto.netlify.app/en/#lite">Mataoto site</a> · Download: <a href="https://github.com/drawerdev/mataotolite/releases">GitHub Releases</a></span>
+  </li>
+  <li>
+    <span class="app-name">Kurakagi</span> <span class="status">1.1.0</span><br>
+    Two-factor authentication codes (TOTP), fully offline.<br>
+    <span class="meta">Android 2.1 or later · Download: <a href="https://github.com/drawerdev/kurakagi/releases">GitHub Releases</a></span>
+  </li>
+  <li>
+    <span class="app-name">HauntChat</span> <span class="status">Coming soon</span><br>
+    An AI chat app that works on old phones. Android 2.3–4.4 connects through a relay running on your PC.<br>
+    <span class="meta">Android 2.3 or later</span>
+  </li>
+</ul>
+<p>All apps are licensed under GPL-3.0-or-later.</p>
+
+<h2 id="download">Download</h2>
+
+<div class="note">
+  <strong>Official sources are only this site and each app's GitHub repository</strong> (for Mataoto, also its official site).
+  An APK from anywhere else may be fake. Check the SHA-256 against the <a href="#checksums">table below</a>.
+</div>
+
+<p>APK files are on each repository's GitHub Releases page: <a href="https://github.com/drawerdev/mataotolite/releases">Mataoto Lite</a>, <a href="https://github.com/drawerdev/kurakagi/releases">Kurakagi</a>. The other apps: <span class="status">Coming soon</span></p>
+
+<h3 id="old">Android 2.x–4.x</h3>
+<p>Old phones often cannot open today's HTTPS websites, including this one. Download the APK on a PC or another phone, then copy it over.</p>
+<ol>
+  <li>On a PC or another phone, save the APK from the app's GitHub Releases page.</li>
+  <li>Check the SHA-256 on the PC (see <a href="#verify">below</a>).</li>
+  <li>Copy the APK to the old phone, using one of:
+    <ul>
+      <li>a USB cable (copy it to the phone's storage),</li>
+      <li>an SD card,</li>
+      <li>Bluetooth.</li>
+    </ul>
+  </li>
+  <li>On the old phone, open <em>Settings → Security</em> (or <em>Applications</em>) and turn on <em>Unknown sources</em>.</li>
+  <li>Open the APK with a file manager or the Downloads app and install it.</li>
+  <li>After installing, you can turn <em>Unknown sources</em> off again.</li>
+</ol>
+
+<h3 id="verify">Check the SHA-256 on a PC</h3>
+<p>Windows (PowerShell):</p>
+<pre>Get-FileHash .\app.apk -Algorithm SHA256</pre>
+<p>macOS / Linux (Terminal):</p>
+<pre>shasum -a 256 app.apk</pre>
+<p>Replace <code>app.apk</code> with the file name. The result must match the APK's SHA-256 in the <a href="#checksums">table</a> exactly. If it does not, do not install it.</p>
+<p>Advanced: to check the signing certificate, run <code>apksigner verify --print-certs app.apk</code> (Android SDK) or <code>keytool -printcert -jarfile app.apk</code> (Java), and compare the SHA-256 fingerprint.</p>
+
+<h3 id="android5">Android 5–7</h3>
+<ul>
+  <li>If this site or GitHub does not open in the built-in browser (for example, a certificate warning), try opening it in Firefox.</li>
+  <li>If you do not have Firefox, use a PC or another phone and follow the <a href="#old">steps for Android 2.x–4.x</a>.</li>
+  <li>On Android 8 or later, Android asks you to allow installs from the browser or file manager the first time instead of <em>Unknown sources</em>.</li>
+</ul>
+
+<h2 id="checksums">Checksums</h2>
+<p>Each APK's SHA-256, and the SHA-256 fingerprint of the certificate it is signed with. The same values are written on each GitHub release.</p>
+<div class="table-box">
+<table>
+  <tr><th>App</th><th>Version</th><th>APK SHA-256</th><th>Signing certificate SHA-256</th></tr>
+  <tr><td>Mataoto</td><td>—</td><td class="hash">Coming soon</td><td class="hash">Coming soon</td></tr>
+  <tr><td>Mataoto Lite</td><td>1.0.0</td><td class="hash">9f22d6aedc1b9323697079953515415fc00820804af7a583d71792410eac4348</td><td class="hash">f58099b39fb32fec46ee1f594a30ce1a204dd1a81dab204c2900a7483f2caf3a</td></tr>
+  <tr><td>Kurakagi</td><td>1.1.0</td><td class="hash">53b6d927e6c68adfd07c8ace922cb96ac889d95d2b086dd06843d2a89766e190</td><td class="hash">785ca5e499ee32482fc2f1eeee91b086311bad222e82c8a05ef52cac5e4f98a4</td></tr>
+  <tr><td>HauntChat</td><td>—</td><td class="hash">Coming soon</td><td class="hash">Coming soon</td></tr>
+</table>
+</div>
+<p>The signing certificate stays the same across versions of an app. If it changes, the APK did not come from drawerdev.</p>
+
+<h2 id="report">Report a problem</h2>
+<p>There are two ways to report a problem:</p>
+<ol>
+  <li>Open an issue on the app's GitHub repository, using the <em>Device report</em> template.</li>
+  <li>Use the <a href="https://docs.google.com/forms/d/e/1FAIpQLSf_zoyWq96qTkPaVP3LHtkUCGloQqXUa2P9kBcE_pbT9mfy3Q/viewform">report form</a>. It works for all apps and needs no GitHub account.</li>
+</ol>
+<p>Some apps (Kurakagi, HauntChat) have <em>Copy error report</em> in <em>Settings → About</em>. Paste it into your report.</p>
+<p>Issue pages:</p>
+<ul>
+  <li>Mataoto: <code>https://github.com/drawerdev/mataoto/issues</code> <span class="status">Coming soon</span></li>
+  <li>Mataoto Lite: <a href="https://github.com/drawerdev/mataotolite/issues">github.com/drawerdev/mataotolite/issues</a></li>
+  <li>Kurakagi: <a href="https://github.com/drawerdev/kurakagi/issues">github.com/drawerdev/kurakagi/issues</a></li>
+  <li>HauntChat: <code>https://github.com/drawerdev/hauntchat/issues</code> <span class="status">Coming soon</span></li>
+</ul>
+<p>No GitHub account? Use the <a href="https://docs.google.com/forms/d/e/1FAIpQLSf_zoyWq96qTkPaVP3LHtkUCGloQqXUa2P9kBcE_pbT9mfy3Q/viewform">report form</a>.</p>
+<p>On Android 4.4 and older, the form may not open. Open <a href="r/index.html">drawerdev.github.io/r</a> on another phone or a PC instead.</p>
+<p>Replies come on GitHub or on this site, not by email.</p>
+<p>Each app's README has two tables: phones the author tested, and reports from users.</p>
+
+<h2 id="support">Support</h2>
+<p>If you would like to support the work, you can do it here:</p>
+<ul>
+  <li>GitHub Sponsors <span class="status">Coming soon</span></li>
+  <li><a href="https://ofuse.me/drawerdev">OFUSE</a> (mainly for people in Japan)</li>
+</ul>
+
+<div class="foot">
+  <p>drawerdev · <a href="ja/index.html" hreflang="ja" lang="ja">日本語</a></p>
+  <p>I use AI in development.</p>
+</div>
+
+</div>
+</body>
+</html>
