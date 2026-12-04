@@ -72,6 +72,20 @@ li { margin: 0.25em 0; }
 }
 .apps .app-name { font-weight: bold; font-size: 1.1em; }
 .apps .meta { color: #555555; font-size: 0.92em; }
+.apps li { overflow: hidden; }
+.apps .icon { float: left; margin: 0 12px 4px 0; }
+.apps .shot {
+  float: right;
+  margin: 0 0 4px 12px;
+  border: 1px solid #cccccc;
+}
+@media (max-width: 480px) {
+  .apps .shot {
+    float: none;
+    display: block;
+    margin: 8px 0 0;
+  }
+}
 
 .status {
   display: inline-block;
@@ -141,6 +155,7 @@ td.hash { font-family: monospace; word-break: break-all; }
   .top { border-bottom-color: #3a3a3a; }
   .top .name { color: #e6e6e6; }
   .apps li { border-color: #3a3a3a; }
+  .apps .shot { border-color: #3a3a3a; }
   .apps .meta, .foot { color: #a8a8a8; }
   .status { color: #f0d27a; background: #2e2610; border-color: #8a6d00; }
   .todo { color: #f0d27a; }
