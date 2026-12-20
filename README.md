@@ -9,6 +9,10 @@ The website for drawerdev, who makes apps for old Android phones. It is publishe
 | `index.html` | English page (default) |
 | `ja/index.html` | Japanese page |
 | `r/index.html` | Short URL page for the report form, for old phones |
+| `hauntchat/index.html` | English page for HauntChat |
+| `ja/hauntchat/index.html` | Japanese page for HauntChat |
+| `sitemap.xml` | List of pages for search engines |
+| `robots.txt` | Crawler rules, and where the sitemap is |
 | `style.css` | Shared stylesheet |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are (no Jekyll build) |
 

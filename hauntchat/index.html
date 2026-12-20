@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HauntChat — AI chat for old Android phones (2.3–17) and BlackBerry 10</title>
+<meta name="description" content="HauntChat is a free, open-source AI chat app for old Android phones. One 0.3 MB APK runs on Android 2.3 to 17 and BlackBerry 10. Gemini, OpenAI, Claude, OpenRouter, Ollama. Bring your own key.">
+<link rel="canonical" href="https://drawerdev.github.io/hauntchat/">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" hreflang="en" href="https://drawerdev.github.io/hauntchat/">
+<link rel="alternate" hreflang="ja" href="https://drawerdev.github.io/ja/hauntchat/">
+<link rel="alternate" hreflang="x-default" href="https://drawerdev.github.io/hauntchat/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HauntChat — AI chat for old Android phones (2.3–17) and BlackBerry 10">
+<meta property="og:description" content="HauntChat is a free, open-source AI chat app for old Android phones. One 0.3 MB APK runs on Android 2.3 to 17 and BlackBerry 10. Gemini, OpenAI, Claude, OpenRouter, Ollama. Bring your own key.">
+<meta property="og:url" content="https://drawerdev.github.io/hauntchat/">
+<meta property="og:image" content="https://drawerdev.github.io/img/icon-hauntchat.png">
+<meta property="og:locale" content="en_US">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "HauntChat",
+  "description": "HauntChat is a free, open-source AI chat app for old Android phones. One 0.3 MB APK runs on Android 2.3 to 17 and BlackBerry 10. Gemini, OpenAI, Claude, OpenRouter, Ollama. Bring your own key.",
+  "url": "https://drawerdev.github.io/hauntchat/",
+  "applicationCategory": "CommunicationApplication",
+  "operatingSystem": "Android 2.3 to 17, BlackBerry 10",
+  "softwareVersion": "0.1.2",
+  "fileSize": "0.3 MB",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "downloadUrl": "https://github.com/drawerdev/hauntchat/releases/latest",
+  "image": "https://drawerdev.github.io/img/icon-hauntchat.png",
+  "screenshot": [
+    "https://drawerdev.github.io/img/shot-hauntchat-start.jpg",
+    "https://drawerdev.github.io/img/shot-hauntchat.jpg"
+  ],
+  "sameAs": [
+    "https://github.com/drawerdev/hauntchat"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "drawerdev",
+    "url": "https://drawerdev.github.io/"
+  },
+  "inLanguage": "en"
+}
+</script>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <a class="name" href="../index.html">drawerdev</a>
+    <span class="lang"><strong>English</strong> | <a href="../ja/hauntchat/index.html" hreflang="ja" lang="ja">日本語</a></span>
+  </div>
+</div>
+
+<div class="wrap">
+
+<div class="lead">
+  <div class="app-head">
+    <img src="../img/icon-hauntchat.png" width="48" height="48" alt="">
+    <h1>HauntChat</h1>
+    <p class="tagline">AI chat for old Android phones. Bring your own key.</p>
+  </div>
+  <p><img src="../img/shot-hauntchat-start.jpg" width="160" alt="HauntChat start screen on an old Android phone"> <img src="../img/shot-hauntchat.jpg" width="160" alt="HauntChat chat screen on an old Android phone"><br>
+  <small>Left: the start screen. Right: a chat. Sony Xperia acro HD (SO-03D), Android 4.0.4. The chat is a sample made for the screenshot.</small></p>
+  <p><strong>Free · No ads · Connects only to the AI you choose · Android 2.3–17 / BlackBerry 10 · 0.3 MB · GPL-3.0-or-later</strong></p>
+  <p>HauntChat is a free, open-source AI chat app for old Android phones, including versions that official AI apps no longer install on. One 0.3 MB APK runs on every Android version from 2.3 (Gingerbread) to 17, and also on BlackBerry 10. You connect it to Google Gemini, OpenRouter, OpenAI, Anthropic Claude, an OpenAI-compatible service or Ollama on your LAN, with your own API key (bring your own key, BYOK). Google Gemini connects straight from the phone on every version, with no PC. It does not need Google Play or Google Play services.</p>
+  <p><small>Version 0.1.2 · Last checked on real phones in December 2026 · This page was updated on 2026-12-20.</small></p>
+  <p><strong><a href="https://github.com/drawerdev/hauntchat/releases/latest">Download APK</a></strong> · <a href="https://github.com/drawerdev/hauntchat">Source code</a> · <a href="../ja/hauntchat/index.html" hreflang="ja" lang="ja">日本語</a></p>
+</div>
+
+<h2>What it does</h2>
+<ul>
+  <li>Chat with Google Gemini, OpenRouter, OpenAI, Anthropic Claude, any OpenAI-compatible service (you set the URL), or Ollama on your LAN.</li>
+  <li>Replies appear as they are written. You can send images (to models that support them) and text files.</li>
+  <li>Small enough for old phones: 0.3 MB, plain Java, no external libraries. It runs even with a 24–32 MB heap.</li>
+  <li>No ads, no tracking. The app only connects to the AI service you choose, and to your own relay if you use one.</li>
+  <li>Passcode lock, dark and light themes, export and import of chat history (API keys are never exported). English and Japanese.</li>
+</ul>
+
+<h2 id="connect">How HauntChat connects</h2>
+<p>How HauntChat connects depends on the Android version and the AI service:</p>
+<div class="table-box">
+<table>
+  <tr><th>Android</th><th>Google Gemini</th><th>OpenRouter, OpenAI, Anthropic Claude</th></tr>
+  <tr><td>5.0–17</td><td>Direct</td><td>Direct</td></tr>
+  <tr><td>2.3–4.4, BlackBerry 10</td><td><strong>Direct</strong></td><td>Through a relay on your PC</td></tr>
+</table>
+</div>
+<p>Most AI services refuse the older encryption in Android 4.4 and older. The relay is a small program, included with HauntChat, that you run on a PC in the same LAN. It needs only Python 3. <a href="https://github.com/drawerdev/hauntchat/blob/master/companion-proxy/README.md">How to start the relay</a></p>
+
+<h2 id="faq">Common questions</h2>
+
+<h3 id="android-4">Can I use AI chat on Android 4.4 KitKat, 4.0 or 2.3?</h3>
+<p>Yes. HauntChat is made for these versions. Google Gemini connects directly from the phone. OpenAI, Anthropic Claude and OpenRouter refuse connections from Android 4.4 and older, so on those versions they go through a small relay that you run on a PC at home.</p>
+
+<h3 id="android-5-9">The official AI apps do not install on my Android 5–9 phone, or it has no Google Play. Can I use AI chat?</h3>
+<p>Yes. As of December 2026, the official apps need Google Play and Android 7.0 or later (ChatGPT), 8.0 or later (Claude) or 10 or later (Gemini). HauntChat needs neither: it does not use Google Play services, and on Android 5.0 and later it connects to every service directly, with no PC. The author has not tried OpenAI, Claude and Ollama with the app yet (they are marked "Untested" in the app).</p>
+
+<h3 id="gemini">The official Gemini app does not install on my phone. Can I still use Gemini?</h3>
+<p>Yes. HauntChat connects to the Gemini API with your own API key from Google AI Studio, so it needs neither the Gemini app nor Google Play.</p>
+
+<h3 id="chatgpt-claude">Can I use ChatGPT or Claude on an old phone?</h3>
+<p>Not the ChatGPT or Claude apps, but the same companies' models: OpenAI's GPT models and Anthropic's Claude, with your own API key from OpenAI or Anthropic. API use is billed by that company, separately from a ChatGPT or Claude subscription. On Android 5.0 and later HauntChat connects directly; on 4.4 and older it needs the relay. The author has not tried OpenAI and Claude with the app yet.</p>
+
+<h3 id="pc">Do I need a PC?</h3>
+<p>Not for Google Gemini, on any version. You need a PC on your home network only to use OpenAI, Anthropic Claude or OpenRouter on Android 4.4 and older. The relay needs only Python 3.</p>
+
+<h3 id="free">Is HauntChat free?</h3>
+<p>The app is free, with no ads and no in-app purchases. If the AI service charges for API use, it bills you directly; some services have a free tier. Check their current prices.</p>
+
+<h3 id="keys">Is my API key safe?</h3>
+<p>The key is sent only to the AI service you chose (or to your own relay). On Android 5.1 and older (and BlackBerry 10) it is only obfuscated on the phone, and on Android 2.3–4.0 the direct connection uses TLS 1.0, which is weak by today's standards. Use a dedicated key with a spending limit. <a href="https://github.com/drawerdev/hauntchat#api-keys-please-read">Details</a></p>
+
+<h3 id="blackberry-10">Does HauntChat run on BlackBerry 10? Do I need root?</h3>
+<p>Yes. The same APK runs on BlackBerry 10, and Google Gemini connects directly, with no PC. The app does not use root: you install the APK from the file manager, and the app carries the root certificates it needs for Gemini. The one phone the author tested, a BlackBerry Classic with 10.3.3, happens to be rooted, so a phone without root has not been tried yet. Other models (Passport, Q10, Q5, Z10, Z30, Z3, Leap) are untested too. If it runs on yours, please tell us. <a href="https://github.com/drawerdev/hauntchat#blackberry-10">How to use it</a></p>
+
+<h3 id="tested">Which phones has HauntChat been tested on?</h3>
+<p>As of December 2026, on real phones: Sony Ericsson Xperia arc (Android 2.3.4), Sony Xperia acro HD (4.0.4), Vodafone VFD 200 (5.1), Google Pixel 6 (17) and BlackBerry Classic (BlackBerry 10.3.3). On emulators: Android 2.3.7, 3.2 and 4.4.2. <a href="https://github.com/drawerdev/hauntchat#tested-by-the-author">Full table</a></p>
+
+<h2 id="download">Download and check</h2>
+<p>Get the APK from the GitHub Releases page: <strong><a href="https://github.com/drawerdev/hauntchat/releases/latest">Download HauntChat 0.1.2</a></strong>. Copies from anywhere else may be fake.</p>
+<p>On Android 2.x–4.x and BlackBerry 10, download it on a PC or another phone, then copy it over. <a href="../index.html#old">Step-by-step guide</a></p>
+<div class="table-box">
+<table>
+  <tr><th>Version</th><th>APK SHA-256</th><th>Signing certificate SHA-256</th></tr>
+  <tr><td>0.1.2</td><td class="hash">4739d8093a1263689108f911bb16eb3e7164a1add10c825f6aaf36a0da54f253</td><td class="hash">76049a22932d3ac1d0d51957d8432d2f7e52070bc9cf58f52c8382fa1e731424</td></tr>
+</table>
+</div>
+<p>How to check the SHA-256: <a href="../index.html#verify">Check the SHA-256 on a PC</a></p>
+
+<h2 id="report">Report a problem</h2>
+<p>Tap "Copy error report" under a failed reply (or in Settings → About), then open an issue at <a href="https://github.com/drawerdev/hauntchat/issues">github.com/drawerdev/hauntchat/issues</a> and paste it. The report never contains API keys or your conversations. No GitHub account? Use the <a href="../r/index.html">report form</a>. Did it run on your phone? Please tell us the same way.</p>
+
+<div class="foot">
+  <p>drawerdev · <a href="../index.html">All apps</a> · <a href="../ja/hauntchat/index.html" hreflang="ja" lang="ja">日本語</a></p>
+  <p>I use AI in development.</p>
+</div>
+
+</div>
+</body>
+</html>
