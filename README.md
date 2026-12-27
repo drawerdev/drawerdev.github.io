@@ -1,6 +1,6 @@
 # drawerdev.github.io
 
-The website for drawerdev, who makes apps for old Android phones. It is published with GitHub Pages at <https://drawerdev.github.io/> from the root of the `master` branch.
+The website for drawerdev, who makes light apps for old and new Android phones. It is published with GitHub Pages at <https://drawerdev.github.io/> from the root of the `master` branch.
 
 ## Files
 
@@ -11,6 +11,15 @@ The website for drawerdev, who makes apps for old Android phones. It is publishe
 | `r/index.html` | Short URL page for the report form, for old phones |
 | `hauntchat/index.html` | English page for HauntChat |
 | `ja/hauntchat/index.html` | Japanese page for HauntChat |
+| `kurakagi/index.html` | English page for Kurakagi |
+| `ja/kurakagi/index.html` | Japanese page for Kurakagi |
+| `install/index.html` | English page: how to install |
+| `ja/install/index.html` | Japanese page: how to install |
+| `safe/index.html` | English page: official sources, checksums, network use |
+| `ja/safe/index.html` | Japanese page: official sources, checksums, network use |
+| `about/index.html` | English page: about the author |
+| `ja/about/index.html` | Japanese page: about the author |
+| `img/` | Icons, screenshots and the QR code of this site |
 | `sitemap.xml` | List of pages for search engines |
 | `robots.txt` | Crawler rules, and where the sitemap is |
 | `style.css` | Shared stylesheet |
@@ -24,9 +33,11 @@ The website for drawerdev, who makes apps for old Android phones. It is publishe
 - Links use relative paths ending in `index.html`, so the pages also open straight from disk.
 - When you change one language, change the other one too.
 
-## Still coming soon
+## When an app is released
 
-Search for `Coming soon` / `準備中`. These mark apps that are not released yet (status, release links, issue links and checksum rows) and GitHub Sponsors, which is shown without a link for now. When an app is released, fill in its row with values taken from the real APK.
+Update the cards, the version table and the report links on the top page, the SHA-256 and network tables on the safety page, the about page, and the page descriptions, in both languages. Take the SHA-256 and certificate values from the real APK.
+
+Write Android ranges with both ends (`Android 2.1–17` / `Android 2.1〜17`), not `2.1+`. When a new Android version is out and tested, update the upper end everywhere: search for `17`.
 
 ## Preview
 

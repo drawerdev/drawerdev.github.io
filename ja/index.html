@@ -3,155 +3,218 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>drawerdev — 古い Android のためのアプリ</title>
-<meta name="description" content="drawerdev は古い Android のためのアプリを作っています。Mataoto・Mataoto Lite・Kurakagi・HauntChat。入手の案内、SHA-256、支援。">
+<title>drawerdev — 古い Android でも、新しい Android でも。軽いアプリ</title>
+<meta name="description" content="古い Android でも、新しい Android でも使える軽いアプリ。音楽プレイヤー Mataoto、2 段階認証 Kurakagi、AI チャット HauntChat。広告・追跡なし。">
 <link rel="stylesheet" href="../style.css">
 <link rel="alternate" hreflang="en" href="https://drawerdev.github.io/">
 <link rel="alternate" hreflang="ja" href="https://drawerdev.github.io/ja/">
 </head>
-<body>
+<body class="home">
 
-<div class="top">
+<div class="header">
   <div class="wrap">
     <a class="name" href="index.html">drawerdev</a>
+    <div class="nav">
+    <a href="#apps">アプリ</a>
+    <a href="install/index.html">入れ方</a>
+    <a href="safe/index.html">安全に使うために</a>
+    <a href="about/index.html">作者について</a>
     <span class="lang"><a href="../index.html" hreflang="en" lang="en">English</a> | <strong>日本語</strong></span>
+    </div>
+  </div>
+</div>
+
+<div class="hero-band">
+  <div class="wrap">
+    <div class="hero-text">
+      <h1>古い Android でも、新しい Android でも。軽いアプリを作っています。</h1>
+      <p class="tagline">引き出しのスマホを、現役のサブ機に。<br>どれも 3 MB 以下。</p>
+      <p><a class="btn btn-get" href="#apps">アプリを選ぶ</a></p>
+    </div>
+    <div class="hero-shots">
+      <a href="#mataoto"><img src="../img/top-mataoto-ja.jpg" width="180" height="308" alt="Mataoto の画面"></a>
+      <a href="#kurakagi"><img src="../img/top-kurakagi-empty-ja.jpg" width="180" height="308" alt="Kurakagi の画面"></a>
+      <a href="#hauntchat"><img src="../img/top-hauntchat-ja.jpg" width="180" height="308" alt="HauntChat の画面"></a>
+    </div>
   </div>
 </div>
 
 <div class="wrap">
 
-<div class="lead">
-  <h1>古い Android のためのアプリを作っています</h1>
-  <p class="tagline">大手のアプリやブラウザに切り捨てられた端末でも、今のアプリとして使えるように。</p>
-  <p>Android 2.1 から動くアプリもあります。対応が切られ始めた Android 8〜10 の端末でも軽く動きます。</p>
-  <p>どのアプリでも約束すること:</p>
-  <ul>
-    <li>アプリの中に広告と追跡を入れません。</li>
-    <li>ソースを公開します。</li>
-    <li>自分の端末で使う機能は、お金を払わなくても使えます。</li>
-  </ul>
-  <p>目次: <a href="#apps">アプリ</a> · <a href="#download">入手のしかた</a> · <a href="#checksums">SHA-256 の表</a> · <a href="#report">問題の報告</a> · <a href="#support">支援</a></p>
+<div class="points">
+  <div class="point">
+    <p><strong>広告・追跡なし</strong><br>どのアプリにも入れていません。</p>
+    <a class="tap" href="safe/index.html">安全に使うために</a>
+  </div>
+  <div class="point">
+    <p><strong>ソースを公開</strong><br>中身を誰でも確かめられます。</p>
+    <a class="tap" href="https://github.com/drawerdev">GitHub</a>
+  </div>
+  <div class="point">
+    <p><strong>実機で確認</strong><br>確かめた機種を公開しています。</p>
+    <a class="tap" href="about/index.html">作者について</a>
+  </div>
 </div>
 
 <h2 id="apps">アプリ</h2>
-<ul class="apps">
-  <li id="mataoto">
-    <img class="icon" src="../img/icon-mataoto.png" width="48" height="48" alt="">
-    <img class="shot" src="../img/shot-mataoto.jpg" width="120" alt="Mataoto の画面">
-    <span class="app-name">Mataoto</span> <span class="status">1.0.0-beta.3</span><br>
-    古い Android を、眺めて楽しい音楽専用機に。ホーム画面としても使えます。<br>
-    <span class="meta">Android 5.0 以上 · 公式サイト: <a href="https://mataoto.netlify.app/">mataoto.netlify.app</a> · ソース: <a href="https://github.com/drawerdev/mataoto">GitHub</a> · 入手: <a href="https://github.com/drawerdev/mataoto/releases/latest">最新の版</a></span>
-  </li>
-  <li id="mataotolite">
-    <img class="icon" src="../img/icon-mataoto-lite.png" width="48" height="48" alt="">
-    <img class="shot" src="../img/shot-mataoto-lite.jpg" width="120" alt="Mataoto Lite の画面">
-    <span class="app-name">Mataoto Lite</span> <span class="status">1.1.0</span><br>
-    古い Android のための、ホーム画面にもなる軽い音楽プレイヤー。Mataoto の軽量版です。<br>
-    <span class="meta">Android 2.1〜14（15 以降は入りません） · 詳しくは <a href="https://github.com/drawerdev/mataotolite">GitHub</a> · 入手: <a href="https://github.com/drawerdev/mataotolite/releases/latest">最新の版</a></span>
-  </li>
-  <li id="kurakagi">
-    <img class="icon" src="../img/icon-kurakagi.png" width="48" height="48" alt="">
-    <img class="shot" src="../img/shot-kurakagi.jpg" width="120" alt="Kurakagi の画面">
-    <span class="app-name">Kurakagi</span> <span class="status">1.1.3</span><br>
-    古い Android のための、通信しない 2 段階認証（TOTP）。<br>
-    <span class="meta">Android 2.1 以上 · 詳しくは <a href="https://github.com/drawerdev/kurakagi">GitHub</a> · 入手: <a href="https://github.com/drawerdev/kurakagi/releases/latest">最新の版</a></span>
-  </li>
-  <li id="hauntchat">
-    <img class="icon" src="../img/icon-hauntchat.png" width="48" height="48" alt="">
-    <img class="shot" src="../img/shot-hauntchat.jpg" width="120" alt="HauntChat の画面">
-    <span class="app-name"><a href="hauntchat/index.html">HauntChat</a></span> <span class="status">0.3.0</span><br>
-    <strong>Android 2.3 から 17 まで、1 本の APK で AI とチャットできます。</strong>BlackBerry 10 でも動きます。無料で始められます。自分のキーも使えます。<br>
-    4.4 以前では、使う AI によって、家の PC で動かす小さな中継を使います。<br>
-    <span class="meta">Android 2.3〜17 · BlackBerry 10 · 詳しくは <a href="hauntchat/index.html">HauntChat のページ</a> · ソース: <a href="https://github.com/drawerdev/hauntchat">GitHub</a> · 入手: <a href="https://github.com/drawerdev/hauntchat/releases/latest">最新の版</a></span>
-  </li>
-</ul>
-<p>ライセンスはどれも GPL-3.0-or-later です。</p>
-
-<h2 id="download">入手のしかた</h2>
-
-<div class="note">
-  <strong>公式の入手先は、このサイトと各アプリの GitHub のリポジトリだけです</strong>（Mataoto は公式サイトも）。
-  ほかの場所から入れたものは偽物の可能性があります。<a href="#checksums">下の表</a>の SHA-256 と照らし合わせてください。
+<p class="picker" id="picker" style="display:none">
+  <label for="ver">お使いの Android の版</label><br>
+  <select id="ver">
+    <option value="">選んでください</option>
+    <option value="1">2.1・2.2</option>
+    <option value="2">2.3〜4.4</option>
+    <option value="3">5.0〜14</option>
+    <option value="4">15〜17</option>
+  </select>
+</p>
+<div class="cards">
+  <div class="slot"><div class="card" id="mataoto" data-ok="1234">
+    <div class="card-head">
+      <img src="../img/icon-mataoto.png" width="48" height="48" alt="">
+      <h3>音楽を聴く</h3>
+      <p class="app-name">Mataoto</p>
+    </div>
+    <p class="card-shot"><img src="../img/top-mataoto-ja.jpg" width="180" height="308" alt="Mataoto の画面"></p>
+    <p>眺めて楽しい音楽プレイヤー。古いスマホを音楽専用機に。</p>
+    <ul class="good">
+      <li>時計とジャケットが並ぶホーム画面</li>
+      <li>電源を入れたら、すぐ音楽プレイヤー</li>
+      <li>CD が回る再生画面</li>
+    </ul>
+    <p class="range">Android 2.1〜17</p>
+    <div class="get">
+      <p>4.4 以前の端末や、軽さ優先なら Lite。</p>
+      <div class="pick" data-ok="34">
+        <a class="btn btn-get" href="https://github.com/drawerdev/mataoto/releases/latest">Mataoto を入手（5.0〜17、2.6MB）</a>
+        <span class="no">この版には入りません</span>
+      </div>
+      <div class="pick" data-ok="123" id="mataotolite">
+        <a class="btn btn-get" href="https://github.com/drawerdev/mataotolite/releases/latest">Lite を入手（2.1〜14、0.2MB）</a>
+        <span class="no">この版には入りません</span>
+      </div>
+    </div>
+    <p class="more"><a href="https://mataoto.netlify.app/">詳しく</a></p>
+    <p class="no">この版には入りません</p>
+  </div></div>
+  <div class="slot"><div class="card" id="kurakagi" data-ok="1234">
+    <div class="card-head">
+      <img src="../img/icon-kurakagi.png" width="48" height="48" alt="">
+      <h3>2 段階認証のコードを出す</h3>
+      <p class="app-name">Kurakagi</p>
+    </div>
+    <p class="card-shot"><img src="../img/top-kurakagi-empty-ja.jpg" width="180" height="308" alt="Kurakagi の画面"></p>
+    <p>通信しない 2 段階認証（TOTP）。古い端末でも、新しい端末でも。</p>
+    <ul class="good">
+      <li>QR コードを読むだけで登録、押すだけでコピー</li>
+      <li>圏外でも、機内モードでもコードが出る</li>
+      <li>通信の権限なし。鍵をネットに送れない作り</li>
+    </ul>
+    <p class="range">Android 2.1〜17 · 0.5MB</p>
+    <div class="get">
+      <a class="btn btn-get" href="https://github.com/drawerdev/kurakagi/releases/latest">Kurakagi を入手</a>
+    </div>
+    <p class="more"><a href="kurakagi/index.html">詳しく</a></p>
+    <p class="no">この版には入りません</p>
+  </div></div>
+  <div class="slot"><div class="card" id="hauntchat" data-ok="234">
+    <div class="card-head">
+      <img src="../img/icon-hauntchat.png" width="48" height="48" alt="">
+      <h3>AI と話す</h3>
+      <p class="app-name">HauntChat</p>
+    </div>
+    <p class="card-shot"><img src="../img/top-hauntchat-ja.jpg" width="180" height="308" alt="HauntChat の画面"></p>
+    <p>古い端末でも、新しい端末でも使える AI チャット。無料で始められます。自分のキーも使えます。</p>
+    <ul class="good">
+      <li>2.3 から 17 まで、無料のキー 1 つで AI とつながる</li>
+      <li>5.0 からは、キーの用意も不要。ログインするだけ</li>
+      <li>無料から大手まで、好きな AI を選べる</li>
+    </ul>
+    <p class="range">Android 2.3〜17 · BlackBerry 10 · 0.3MB</p>
+    <div class="get">
+      <a class="btn btn-get" href="https://github.com/drawerdev/hauntchat/releases/latest">HauntChat を入手</a>
+    </div>
+    <p class="more"><a href="hauntchat/index.html">詳しく</a></p>
+    <p class="no">この版には入りません</p>
+  </div></div>
 </div>
 
-<p>APK は各リポジトリの GitHub の Releases に置きます。次のリンクは最新の版を開きます: <a href="https://github.com/drawerdev/mataoto/releases/latest">Mataoto</a>・<a href="https://github.com/drawerdev/mataotolite/releases/latest">Mataoto Lite</a>・<a href="https://github.com/drawerdev/kurakagi/releases/latest">Kurakagi</a>・<a href="https://github.com/drawerdev/hauntchat/releases/latest">HauntChat</a>。</p>
-
-<h3 id="old">Android 2.x〜4.x の方</h3>
-<p>古い端末は、このサイトを含め、今の HTTPS のサイトを開けないことが多いです。PC や別のスマホで APK を保存して、端末へ送ってください。</p>
-<ol>
-  <li>PC や別のスマホで、アプリの GitHub の Releases から APK を保存します。</li>
-  <li>PC で SHA-256 を確かめます（<a href="#verify">下を参照</a>）。</li>
-  <li>APK を古い端末へ送ります。方法は次のどれか:
-    <ul>
-      <li>USB ケーブル（端末の内部ストレージへコピー）</li>
-      <li>SD カード</li>
-      <li>Bluetooth</li>
-    </ul>
-  </li>
-  <li>古い端末の「設定 → セキュリティ」（または「アプリケーション」）で「提供元不明のアプリ」を許可します。</li>
-  <li>ファイルマネージャーや「ダウンロード」のアプリで APK を開き、インストールします。</li>
-  <li>インストールが済んだら、「提供元不明のアプリ」は元に戻してかまいません。</li>
-</ol>
-
-<h3 id="verify">PC で SHA-256 を確かめる</h3>
-<p>Windows（PowerShell）:</p>
-<pre>Get-FileHash .\app.apk -Algorithm SHA256</pre>
-<p>macOS・Linux（ターミナル）:</p>
-<pre>shasum -a 256 app.apk</pre>
-<p><code>app.apk</code> はファイル名に置き換えてください。出た値が<a href="#checksums">表</a>の「APK の SHA-256」と完全に一致すれば本物です。一致しなければインストールしないでください。</p>
-<p>詳しい方へ: 署名の証明書は <code>apksigner verify --print-certs app.apk</code>（Android SDK）か <code>keytool -printcert -jarfile app.apk</code>（Java）で表示し、SHA-256 の指紋を照らし合わせられます。</p>
-
-<h3 id="android5">Android 5〜7 の方</h3>
-<ul>
-  <li>最初から入っているブラウザでこのサイトや GitHub が開けないとき（証明書の警告が出るなど）は、Firefox で開いてみてください。</li>
-  <li>Firefox が無いときは、PC や別のスマホを使って <a href="#old">2.x〜4.x の手順</a>で入れてください。</li>
-  <li>Android 8 以降は「提供元不明のアプリ」の代わりに、初めて入れるときにブラウザやファイルマネージャーごとの許可を求められます。</li>
-</ul>
-
-<h2 id="checksums">SHA-256 の表</h2>
-<p>各 APK の SHA-256 と、署名の証明書の指紋（SHA-256）です。各リポジトリの Releases にも同じ値を書きます。</p>
+<details class="versions">
+<summary>Android の版ごとの一覧</summary>
 <div class="table-box">
 <table>
-  <tr><th>アプリ</th><th>版</th><th>APK の SHA-256</th><th>署名の証明書の SHA-256</th></tr>
-  <tr><td>Mataoto</td><td>1.0.0-beta.3</td><td class="hash">d260e331348977233007edfbd6a875f0e6a5a396181b22d3b1a63fafb2ac495c</td><td class="hash">75c9bbd7733633dfb4e1f49ad822455416d1af53c8550d6bfe03525d5ac3848e</td></tr>
-  <tr><td>Mataoto Lite</td><td>1.1.0</td><td class="hash">a80917792ee838f7488d91c5d577317957612624cb2b981a4a0f074c7bf2ad7e</td><td class="hash">f58099b39fb32fec46ee1f594a30ce1a204dd1a81dab204c2900a7483f2caf3a</td></tr>
-  <tr><td>Kurakagi</td><td>1.1.3</td><td class="hash">6fdad5fc397c7818312f10c975c9e8665f547462a8d67aae9121b111c009f248</td><td class="hash">785ca5e499ee32482fc2f1eeee91b086311bad222e82c8a05ef52cac5e4f98a4</td></tr>
-  <tr><td>HauntChat</td><td>0.3.0</td><td class="hash">d8e1fd7b1113e2378c2e4a166d32a177aaa4bc1fd508c8aaf01de9d215c77d04</td><td class="hash">76049a22932d3ac1d0d51957d8432d2f7e52070bc9cf58f52c8382fa1e731424</td></tr>
+  <tr><th>Android</th><th>音楽</th><th>2 段階認証</th><th>AI チャット</th></tr>
+  <tr><td>2.1・2.2</td><td>Mataoto Lite</td><td>Kurakagi</td><td>—</td></tr>
+  <tr><td>2.3〜4.4</td><td>Mataoto Lite</td><td>Kurakagi</td><td>HauntChat</td></tr>
+  <tr><td>5.0〜14</td><td>Mataoto（重いときは Lite）</td><td>Kurakagi</td><td>HauntChat</td></tr>
+  <tr><td>15〜17</td><td>Mataoto</td><td>Kurakagi</td><td>HauntChat</td></tr>
 </table>
 </div>
-<p>署名の証明書は、同じアプリなら版が変わっても同じです。違っていたら、drawerdev が作った APK ではありません。</p>
+<p class="note-small">作るときに対象にしている範囲です。実機で確かめた端末は、各アプリのページにあります。</p>
+</details>
 
+<h2 id="another">別の端末に入れる</h2>
+<div class="qr">
+  <img src="../img/qr-site.png" width="185" height="185" alt="https://drawerdev.github.io/ の QR コード">
+  <div class="qr-text">
+    <p>入れたいスマホで読むと、このサイトが開きます。</p>
+    <p>Android 4.4 以前では開けないことが多いので、PC か別のスマホで保存して送ってください。<a href="install/index.html#old">入れ方</a></p>
+  </div>
+</div>
+
+<div class="minor">
 <h2 id="report">問題の報告</h2>
-<p>問題の報告のしかたは 2 つあります。</p>
-<ol>
-  <li>アプリの GitHub のリポジトリの issues に、「動作の報告（Device report）」のひな形を使って書く。</li>
-  <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSf_zoyWq96qTkPaVP3LHtkUCGloQqXUa2P9kBcE_pbT9mfy3Q/viewform">報告のフォーム</a>を使う。全アプリ共通で、GitHub のアカウントは要りません。</li>
-</ol>
-<p>一部のアプリ（Kurakagi・HauntChat）は、「設定 → 情報」に「エラー報告をコピー」があります。それを報告に貼ってください。</p>
-<p>issues のページ:</p>
-<ul>
-  <li>Mataoto: <a href="https://github.com/drawerdev/mataoto/issues">github.com/drawerdev/mataoto/issues</a></li>
-  <li>Mataoto Lite: <a href="https://github.com/drawerdev/mataotolite/issues">github.com/drawerdev/mataotolite/issues</a></li>
-  <li>Kurakagi: <a href="https://github.com/drawerdev/kurakagi/issues">github.com/drawerdev/kurakagi/issues</a></li>
-  <li>HauntChat: <a href="https://github.com/drawerdev/hauntchat/issues">github.com/drawerdev/hauntchat/issues</a></li>
-</ul>
-<p>GitHub のアカウントが無い方は、<a href="https://docs.google.com/forms/d/e/1FAIpQLSf_zoyWq96qTkPaVP3LHtkUCGloQqXUa2P9kBcE_pbT9mfy3Q/viewform">報告のフォーム</a>を使ってください。</p>
+<p><a href="https://docs.google.com/forms/d/e/1FAIpQLSf_zoyWq96qTkPaVP3LHtkUCGloQqXUa2P9kBcE_pbT9mfy3Q/viewform">報告のフォーム</a>（全アプリ共通で、GitHub のアカウントは要りません）か、GitHub の issues に書いてください:</p>
+<p><a class="tap" href="https://github.com/drawerdev/mataoto/issues">Mataoto</a>・<a class="tap" href="https://github.com/drawerdev/mataotolite/issues">Mataoto Lite</a>・<a class="tap" href="https://github.com/drawerdev/kurakagi/issues">Kurakagi</a>・<a class="tap" href="https://github.com/drawerdev/hauntchat/issues">HauntChat</a></p>
 <p>Android 4.4 以前では、フォームが開けないことがあります。そのときは、別のスマホか PC で <a href="../r/index.html">drawerdev.github.io/r</a> を開いてください。</p>
+<p>Kurakagi と HauntChat は、「設定 → 情報」に「エラー報告をコピー」があります。それを報告に貼ってください。</p>
 <p>返事は GitHub かこのサイトでします。メールではしません。</p>
-<p>各アプリの README に、作者が確かめた機種の表と、利用者の報告の表があります。</p>
 
 <h2 id="support">支援</h2>
-<p>応援していただける方は、こちらからどうぞ。</p>
-<ul>
-  <li><a href="https://ofuse.me/drawerdev">OFUSE</a></li>
-  <li>GitHub Sponsors <span class="status">準備中</span></li>
-</ul>
+<p>応援していただける方は、<a href="https://ofuse.me/drawerdev">OFUSE</a> からどうぞ。</p>
+</div>
 
 <div class="foot">
+  <p class="foot-nav">
+    <a href="#apps">アプリ</a>
+    <a href="install/index.html">入れ方</a>
+    <a href="safe/index.html">安全に使うために</a>
+    <a href="about/index.html">作者について</a>
+  </p>
   <p>drawerdev · <a href="../index.html" hreflang="en" lang="en">English</a></p>
   <p>開発に AI を使っています。</p>
+  <p>ライセンスはどれも GPL-3.0-or-later です。</p>
 </div>
 
 </div>
+
+<script>
+(function () {
+  var go = {
+    '#download': 'install/index.html',
+    '#old': 'install/index.html#old',
+    '#android5': 'install/index.html#android5',
+    '#checksums': 'safe/index.html#checksums',
+    '#verify': 'safe/index.html#verify'
+  };
+  if (go.hasOwnProperty(location.hash)) { location.replace(go[location.hash]); return; }
+  var sel = document.getElementById('ver');
+  var box = document.getElementById('picker');
+  if (!sel || !box || !document.querySelectorAll) { return; }
+  function apply() {
+    var v = sel.value;
+    var items = document.querySelectorAll('[data-ok]');
+    var i, el, off, name;
+    for (i = 0; i < items.length; i++) {
+      el = items[i];
+      off = v !== '' && el.getAttribute('data-ok').indexOf(v) === -1;
+      name = el.className.replace(/ off\b/g, '');
+      el.className = off ? name + ' off' : name;
+    }
+  }
+  box.style.display = 'block';
+  sel.onchange = apply;
+  apply();
+}());
+</script>
 </body>
 </html>

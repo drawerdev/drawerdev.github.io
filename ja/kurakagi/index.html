@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kurakagi（蔵鍵）— 古い Android でも使える、通信しない 2 段階認証（TOTP）アプリ</title>
+<meta name="description" content="Kurakagi（蔵鍵）は、古い Android でも新しい Android でも使える、無料・オープンソースの 2 段階認証（TOTP）アプリです。Android 2.1 以上、0.5MB。通信せず、広告もなく、Google Play も要りません。">
+<link rel="canonical" href="https://drawerdev.github.io/ja/kurakagi/">
+<link rel="stylesheet" href="../../style.css">
+<link rel="alternate" hreflang="en" href="https://drawerdev.github.io/kurakagi/">
+<link rel="alternate" hreflang="ja" href="https://drawerdev.github.io/ja/kurakagi/">
+<link rel="alternate" hreflang="x-default" href="https://drawerdev.github.io/kurakagi/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kurakagi（蔵鍵）— 古い Android でも使える、通信しない 2 段階認証（TOTP）アプリ">
+<meta property="og:description" content="Kurakagi（蔵鍵）は、古い Android でも新しい Android でも使える、無料・オープンソースの 2 段階認証（TOTP）アプリです。Android 2.1 以上、0.5MB。通信せず、広告もなく、Google Play も要りません。">
+<meta property="og:url" content="https://drawerdev.github.io/ja/kurakagi/">
+<meta property="og:image" content="https://drawerdev.github.io/img/icon-kurakagi.png">
+<meta property="og:locale" content="ja_JP">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Kurakagi",
+  "alternateName": "蔵鍵",
+  "description": "Kurakagi（蔵鍵）は、古い Android でも新しい Android でも使える、無料・オープンソースの 2 段階認証（TOTP）アプリです。Android 2.1 以上、0.5MB。通信せず、広告もなく、Google Play も要りません。",
+  "url": "https://drawerdev.github.io/ja/kurakagi/",
+  "applicationCategory": "SecurityApplication",
+  "operatingSystem": "Android 2.1 以上",
+  "softwareVersion": "1.1.3",
+  "fileSize": "0.5 MB",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "downloadUrl": "https://github.com/drawerdev/kurakagi/releases/latest",
+  "image": "https://drawerdev.github.io/img/icon-kurakagi.png",
+  "screenshot": [
+    "https://drawerdev.github.io/img/shot-kurakagi.jpg",
+    "https://drawerdev.github.io/img/shot-kurakagi-3slot.jpg"
+  ],
+  "sameAs": [
+    "https://github.com/drawerdev/kurakagi"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "drawerdev",
+    "url": "https://drawerdev.github.io/"
+  },
+  "inLanguage": "ja"
+}
+</script>
+</head>
+<body class="home doc">
+
+<div class="header">
+  <div class="wrap">
+    <a class="name" href="../index.html">drawerdev</a>
+    <div class="nav">
+    <a href="../index.html#apps">アプリ</a>
+    <a href="../install/index.html">入れ方</a>
+    <a href="../safe/index.html">安全に使うために</a>
+    <a href="../about/index.html">作者について</a>
+    <span class="lang"><a href="../../kurakagi/index.html" hreflang="en" lang="en">English</a> | <strong>日本語</strong></span>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+<div class="lead">
+  <div class="app-head">
+    <img src="../../img/icon-kurakagi.png" width="48" height="48" alt="">
+    <h1>Kurakagi（蔵鍵）</h1>
+    <p class="tagline">通信しない 2 段階認証（TOTP）。古い端末でも、新しい端末でも。</p>
+  </div>
+  <p><img src="../../img/shot-kurakagi.jpg" width="160" alt="古い Android の Kurakagi のコードの一覧"> <img src="../../img/shot-kurakagi-3slot.jpg" width="160" alt="前・今・次のコードを並べた Kurakagi の画面"><br>
+  <small>左: コードの一覧。右: 前・今・次のコードを並べた所。Sony Xperia acro HD（SO-03D）、Android 4.0.4。アカウントは作り物です。</small></p>
+  <p><strong>無料 · 広告なし · 通信しない · Android 2.1〜17 · 0.5MB · GPL-3.0-or-later</strong></p>
+  <p>Kurakagi（蔵鍵）は、2 段階認証（TOTP）の 6 桁のコードを出す、無料・オープンソースの認証アプリです。0.5MB の 1 本の APK で、Android 2.1 以上で動くように作っています。今の認証アプリの多くが対応しなくなった Android 2.3・4.0・4.4 も対象です。</p>
+  <p>インターネットにつながなくても使えます。通信の権限を持たないので、鍵をどこかへ送ることはできません。Google Play も Google Play 開発者サービスも要りません。</p>
+  <p>引き出しに眠っているスマホをコード専用の端末にすることも、今使っているスマホに入れることもできます。作者は Android 2.3.4 から 17 までの実機で確かめました。</p>
+  <p><small>版 1.1.3 · 2026 年 12 月に実機で確かめた時点 · このページの更新は 2026-12-27</small></p>
+  <p><strong><a href="https://github.com/drawerdev/kurakagi/releases/latest">APK を入手</a></strong> · <a href="https://github.com/drawerdev/kurakagi">ソースコード</a> · <a href="../../kurakagi/index.html" hreflang="en" lang="en">English</a></p>
+</div>
+
+<h2 id="start">始め方</h2>
+<ol>
+  <li>APK を入れます。Android 4.4 以前では、PC や別のスマホで保存してから端末へ送ります。 <a href="../install/index.html#old">手順</a></li>
+  <li>守りたいサイトやアプリの設定で、2 段階認証をオンにし、「認証アプリ」を選びます。QR コードが出ます。</li>
+  <li>Kurakagi で「QRスキャン追加」のボタンを押し、カメラを QR コードに向けます。カメラが無ければ、「手動で追加」のボタンからシークレットキーを入力します。</li>
+  <li>Kurakagi に出たコードをサイトに入力すれば終わりです。サイトがくれるリカバリーコードも控えておいてください。</li>
+</ol>
+
+<h2>できること</h2>
+<ul>
+  <li>アカウントごとに今のコードを出します。コードを押すとコピーできます。</li>
+  <li>「3連コード」を押すと前と次のコードも並ぶので、時計が少しずれた端末でも使えます。</li>
+  <li>QR コードの読み取りか、シークレットキーの手入力でアカウントを足せます。6 桁と 8 桁、SHA-1・SHA-256・SHA-512 に対応しています。</li>
+  <li>アカウントのシークレットキーや QR コードをもう一度出して、紙に控えたり、別の端末へ写したりできます。その画面はスクリーンショットを禁止しています。</li>
+  <li>全部のアカウントを 1 つのファイルにバックアップできます。必ずパスワードで暗号化します。</li>
+  <li>暗い表示と明るい表示。英語と日本語。</li>
+</ul>
+
+<h2 id="faq">よくある質問</h2>
+
+<h3 id="android-4">Android 4.4・4.0・2.3 で使える認証アプリはありますか？</h3>
+<p>あります。Kurakagi は、Android 2.1 までの古い版のために作っています。作者は Android 2.3.4 と 4.0.4 の実機で確かめました。確かめた一番古い版は 2.3.4 で、3.x は確かめていません。</p>
+
+<h3 id="no-google-play">認証アプリが古い端末に入りません。Google Play の無い端末でも使える物はありますか？</h3>
+<p>Kurakagi が使えます。APK のファイルを自分で入れるアプリで、Google Play も Google Play 開発者サービスも使いません。標準の QR コードかシークレットキーで認証アプリを登録できるサービスで使えます。</p>
+
+<h3 id="offline">インターネットにつながなくても使えますか？</h3>
+<p>いつでも使えます。コードは、シークレットキーと時刻から端末の中で計算します。Android の INTERNET の権限を持たないので、機内モードでも、SIM カードや Wi-Fi が無くても動きます。端末の時計は合っている必要があります。</p>
+
+<h3 id="services">どのサービスで使えますか？</h3>
+<p>時刻式のコード（TOTP）を使い、標準の QR コードかシークレットキーを出すサービスで使えます。回数式のコード（HOTP）、SMS で届くコード、画面を押して承認する方式には対応していません。</p>
+
+<h3 id="clock">古い端末の時計がずれています。コードは使えますか？</h3>
+<p>ずれを直せば使えます。端末の時計を合わせるか、Kurakagi の「設定」で補正します（1 秒か 10 秒ずつ）。少しのずれなら、「3連コード」を押して前か次のコードを使えます。</p>
+
+<h3 id="move">Google Authenticator からアカウントを移せますか？</h3>
+<p>Google Authenticator の書き出しの QR コードからは移せません。形式が違うので、Kurakagi では読めません。サービスごとに 2 段階認証を設定し直し、新しい QR コードを Kurakagi で読んでください。同じアカウントを 2 台で使うときは、設定を終える前に、同じ QR コードを両方の端末で読みます。</p>
+
+<h3 id="backup">古い端末が壊れたらどうなりますか？</h3>
+<p>前もって作った控えが必要なので、最初の日に作ってください。シークレットキーを紙に書くか、「設定」で暗号化したバックアップのファイルを作り、別の機器に置きます。各サービスのリカバリーコードも控えてください。Android 2.x の実機では暗号化バックアップをまだ確かめていないので、2.x では紙に控えてください。</p>
+
+<h3 id="safe">古い端末に 2 段階認証の鍵を入れても安全ですか？</h3>
+<p>端末を誰が手にできるかによります。Kurakagi は通信しないので、アプリから鍵がネットに漏れることはありません。ただし、端末の中の鍵は暗号化していません。古い Android には鍵を安全に預ける仕組みが無いためです。Kurakagi 自身のパスコードもありません。ロックを解除した端末や root 化した端末からは読めます。古い端末には、もうセキュリティの更新も来ません。画面ロックをかけ、ネットにつながず、コード専用で使ってください。<a href="https://github.com/drawerdev/kurakagi#セキュリティの考え方できることできないこと">詳しく</a></p>
+
+<h3 id="new-phones">新しい Android でも使えますか？</h3>
+<p>使えます。同じ APK が新しい端末でも動きます。作者は Google Pixel 6（Android 17）で確かめました。</p>
+
+<h3 id="free">Kurakagi は無料ですか？</h3>
+<p>無料です。広告も追跡もアプリ内の課金もありません。ソースコードは GPL-3.0-or-later で公開しています。</p>
+
+<h3 id="tested">Kurakagi はどの端末で確かめましたか？</h3>
+<p>2026 年 12 月の時点で、実機は Sony Ericsson Xperia arc（Android 2.3.4）・Sony Xperia acro HD（4.0.4）・Vodafone VFD 200（5.1）・Sony Xperia Z5 Compact（7.0）・Xperia X Compact（8.0）・Google Pixel 6（17）です。Sony Xperia XZ2 Premium（10）は、入ることと起動することだけを見ました。確かめた内容は端末ごとに違います。<a href="https://github.com/drawerdev/kurakagi#作者が確かめた範囲">表を見る</a></p>
+
+<h2 id="download">入手と確かめ方</h2>
+<p>APK は GitHub の Releases から入れてください: <strong><a href="https://github.com/drawerdev/kurakagi/releases/latest">Kurakagi 1.1.3 を入手</a></strong>。ほかの場所から入れたものは、偽物の可能性があります。</p>
+<p>Android 2.x〜4.x では、PC や別のスマホで保存してから端末へ送ります。 <a href="../install/index.html#old">手順</a></p>
+<div class="table-box">
+<table>
+  <tr><th>版</th><th>APK の SHA-256</th><th>署名の証明書の SHA-256</th></tr>
+  <tr><td>1.1.3</td><td class="hash">6fdad5fc397c7818312f10c975c9e8665f547462a8d67aae9121b111c009f248</td><td class="hash">785ca5e499ee32482fc2f1eeee91b086311bad222e82c8a05ef52cac5e4f98a4</td></tr>
+</table>
+</div>
+<p>SHA-256 の確かめ方: <a href="../safe/index.html#verify">PC で SHA-256 を確かめる</a></p>
+
+<h2 id="report">問題の報告</h2>
+<p>「設定 → 情報」の「エラー報告をコピー」を押してから、<a href="https://github.com/drawerdev/kurakagi/issues">github.com/drawerdev/kurakagi/issues</a> に新しい issue を作って貼り付けてください。入るのはアプリの版・Android の版・機種名だけです。シークレットキー・QR コード・アカウントの名前は貼らないでください。GitHub のアカウントが無いときは、<a href="../../r/index.html">報告のフォーム</a>を使ってください。お使いの端末で動いたかも、同じ方法で知らせてください。</p>
+
+<div class="foot">
+  <p class="foot-nav">
+    <a href="../index.html#apps">アプリ</a>
+    <a href="../install/index.html">入れ方</a>
+    <a href="../safe/index.html">安全に使うために</a>
+    <a href="../about/index.html">作者について</a>
+  </p>
+  <p>drawerdev · <a href="../../kurakagi/index.html" hreflang="en" lang="en">English</a></p>
+  <p>開発に AI を使っています。</p>
+</div>
+
+</div>
+</body>
+</html>

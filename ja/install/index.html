@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>入れ方 — drawerdev</title>
+<meta name="description" content="drawerdev のアプリの入れ方。Android 8 以上、5〜7、4.4 以前に分けて説明します。">
+<link rel="stylesheet" href="../../style.css">
+<link rel="alternate" hreflang="en" href="https://drawerdev.github.io/install/">
+<link rel="alternate" hreflang="ja" href="https://drawerdev.github.io/ja/install/">
+</head>
+<body class="home doc">
+
+<div class="header">
+  <div class="wrap">
+    <a class="name" href="../index.html">drawerdev</a>
+    <div class="nav">
+    <a href="../index.html#apps">アプリ</a>
+    <a href="../install/index.html">入れ方</a>
+    <a href="../safe/index.html">安全に使うために</a>
+    <a href="../about/index.html">作者について</a>
+    <span class="lang"><a href="../../install/index.html" hreflang="en" lang="en">English</a> | <strong>日本語</strong></span>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+<div class="lead">
+  <h1>入れ方</h1>
+</div>
+
+<div class="note">
+  <strong>公式の入手先は、このサイトと各アプリの GitHub のリポジトリだけです</strong>（Mataoto は公式サイトも）。
+  ほかの場所から入れたものは偽物の可能性があります。<a href="../safe/index.html#checksums">SHA-256 の表</a>と照らし合わせてください。
+</div>
+<p>最新の版: <a href="https://github.com/drawerdev/mataoto/releases/latest">Mataoto</a>・<a href="https://github.com/drawerdev/mataotolite/releases/latest">Mataoto Lite</a>・<a href="https://github.com/drawerdev/kurakagi/releases/latest">Kurakagi</a>・<a href="https://github.com/drawerdev/hauntchat/releases/latest">HauntChat</a></p>
+<ul>
+  <li><a href="#android8">Android 8 以上</a></li>
+  <li><a href="#android5">Android 5〜7</a></li>
+  <li><a href="#old">Android 4.4 以前（PC か別のスマホから送る）</a></li>
+</ul>
+
+<h2 id="warning">警告が出るのは正しい動きです</h2>
+<p>Google Play 以外から入れるアプリには、Android が警告を出します。これは正しい動きです。入手先を確かめ、心配なら SHA-256 を照らし合わせてください。気になるなら、入れないでかまいません。</p>
+<p>入れ終わったら、許可は元に戻せます。</p>
+
+<div class="fig">
+  <div class="fig-title">設定 → セキュリティ</div>
+  <div class="row"><span class="box"></span>提供元不明のアプリ</div>
+</div>
+<div class="fig">
+  <div class="fig-title">アプリ名</div>
+  <div class="row">このアプリをインストールしますか？</div>
+  <div class="keys"><span class="key">キャンセル</span><span class="key">インストール</span></div>
+</div>
+<p class="note-small">図は形を示した物です。文字や見た目は機種と版で違います。</p>
+
+<h2 id="android8">① Android 8 以上</h2>
+<p>Android 8 以降は「提供元不明のアプリ」の代わりに、初めて入れるときにブラウザやファイルマネージャーごとの許可を求められます。</p>
+<ol>
+  <li>入れたいスマホで<a href="../index.html#apps">このサイト</a>を開き、アプリの「入手」を押します。</li>
+  <li>GitHub のページの「Assets」にある、名前が <code>.apk</code> で終わるファイルを押して保存します。</li>
+  <li>保存したファイルを開きます。</li>
+  <li>初めてのときは、ブラウザやファイルマネージャーに「この提供元のアプリを許可」を求められます。許可して戻ります。</li>
+  <li>「インストール」を押します。</li>
+  <li>済んだら、許可は設定で元に戻せます。</li>
+</ol>
+
+<h2 id="android5">② Android 5〜7</h2>
+<ol>
+  <li>「設定 → セキュリティ」で「提供元不明のアプリ」を許可します。</li>
+  <li><a href="#android8">①</a>の 1〜2 と同じように、APK を保存します。</li>
+  <li>保存した APK を、通知か「ダウンロード」のアプリから開き、インストールします。</li>
+  <li>済んだら「提供元不明のアプリ」を元に戻します。</li>
+</ol>
+<p>開けないときは:</p>
+<ul>
+  <li>最初から入っているブラウザでこのサイトや GitHub が開けないとき（証明書の警告が出るなど）は、Firefox で開いてみてください。</li>
+  <li>Firefox が無いときは、PC や別のスマホを使って <a href="#old">4.4 以前の手順</a>で入れてください。</li>
+</ul>
+
+<h2 id="old">③ Android 4.4 以前（PC か別のスマホから送る）</h2>
+<p>古い端末は、このサイトを含め、今の HTTPS のサイトを開けないことが多いです。PC や別のスマホで APK を保存して、端末へ送ってください。</p>
+<ol>
+  <li>PC や別のスマホで、アプリの GitHub の Releases から APK を保存します。</li>
+  <li>PC で SHA-256 を確かめます（<a href="../safe/index.html#verify">確かめ方</a>）。</li>
+  <li>APK を古い端末へ送ります。方法は次のどれか:
+    <ul>
+      <li>USB ケーブル（端末の内部ストレージへコピー）</li>
+      <li>SD カード</li>
+      <li>Bluetooth</li>
+    </ul>
+  </li>
+  <li>古い端末の「設定 → セキュリティ」（または「アプリケーション」）で「提供元不明のアプリ」を許可します。</li>
+  <li>ファイルマネージャーや「ダウンロード」のアプリで APK を開き、インストールします。</li>
+  <li>インストールが済んだら、「提供元不明のアプリ」は元に戻してかまいません。</li>
+</ol>
+
+<div class="foot">
+  <p class="foot-nav">
+    <a href="../index.html#apps">アプリ</a>
+    <a href="../install/index.html">入れ方</a>
+    <a href="../safe/index.html">安全に使うために</a>
+    <a href="../about/index.html">作者について</a>
+  </p>
+  <p>drawerdev · <a href="../../install/index.html" hreflang="en" lang="en">English</a></p>
+  <p>開発に AI を使っています。</p>
+</div>
+
+</div>
+</body>
+</html>

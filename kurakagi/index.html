@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kurakagi — offline authenticator (TOTP / 2FA) for old Android phones, 2.1 and later</title>
+<meta name="description" content="Kurakagi is a free, open-source two-factor authenticator (TOTP) that works offline on old and new Android phones, from Android 2.1. 0.5 MB, no ads, no network access, no Google Play needed.">
+<link rel="canonical" href="https://drawerdev.github.io/kurakagi/">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" hreflang="en" href="https://drawerdev.github.io/kurakagi/">
+<link rel="alternate" hreflang="ja" href="https://drawerdev.github.io/ja/kurakagi/">
+<link rel="alternate" hreflang="x-default" href="https://drawerdev.github.io/kurakagi/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kurakagi — offline authenticator (TOTP / 2FA) for old Android phones, 2.1 and later">
+<meta property="og:description" content="Kurakagi is a free, open-source two-factor authenticator (TOTP) that works offline on old and new Android phones, from Android 2.1. 0.5 MB, no ads, no network access, no Google Play needed.">
+<meta property="og:url" content="https://drawerdev.github.io/kurakagi/">
+<meta property="og:image" content="https://drawerdev.github.io/img/icon-kurakagi.png">
+<meta property="og:locale" content="en_US">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Kurakagi",
+  "alternateName": "蔵鍵",
+  "description": "Kurakagi is a free, open-source two-factor authenticator (TOTP) that works offline on old and new Android phones, from Android 2.1. 0.5 MB, no ads, no network access, no Google Play needed.",
+  "url": "https://drawerdev.github.io/kurakagi/",
+  "applicationCategory": "SecurityApplication",
+  "operatingSystem": "Android 2.1 and later",
+  "softwareVersion": "1.1.3",
+  "fileSize": "0.5 MB",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "downloadUrl": "https://github.com/drawerdev/kurakagi/releases/latest",
+  "image": "https://drawerdev.github.io/img/icon-kurakagi.png",
+  "screenshot": [
+    "https://drawerdev.github.io/img/shot-kurakagi.jpg",
+    "https://drawerdev.github.io/img/shot-kurakagi-3slot.jpg"
+  ],
+  "sameAs": [
+    "https://github.com/drawerdev/kurakagi"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "drawerdev",
+    "url": "https://drawerdev.github.io/"
+  },
+  "inLanguage": "en"
+}
+</script>
+</head>
+<body class="home doc">
+
+<div class="header">
+  <div class="wrap">
+    <a class="name" href="../index.html">drawerdev</a>
+    <div class="nav">
+    <a href="../index.html#apps">Apps</a>
+    <a href="../install/index.html">How to install</a>
+    <a href="../safe/index.html">Staying safe</a>
+    <a href="../about/index.html">About the author</a>
+    <span class="lang"><strong>English</strong> | <a href="../ja/kurakagi/index.html" hreflang="ja" lang="ja">日本語</a></span>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+<div class="lead">
+  <div class="app-head">
+    <img src="../img/icon-kurakagi.png" width="48" height="48" alt="">
+    <h1>Kurakagi</h1>
+    <p class="tagline">An offline two-factor authenticator (TOTP) for old and new Android phones.</p>
+  </div>
+  <p><img src="../img/shot-kurakagi.jpg" width="160" alt="Kurakagi code list on an old Android phone"> <img src="../img/shot-kurakagi-3slot.jpg" width="160" alt="Kurakagi showing the previous, current and next codes"><br>
+  <small>Left: the code list. Right: the previous, current and next codes side by side. Sony Xperia acro HD (SO-03D), Android 4.0.4. The accounts are made up.</small></p>
+  <p><strong>Free · No ads · No network access · Android 2.1–17 · 0.5 MB · GPL-3.0-or-later</strong></p>
+  <p>Kurakagi is a free, open-source authenticator app that shows the 6-digit codes for two-factor authentication (TOTP). One 0.5 MB APK is made to run on Android 2.1 and later, including Android 2.3, 4.0 and 4.4, which many current authenticator apps no longer support.</p>
+  <p>It works without the internet. The app has no network permission, so it cannot send your keys anywhere. It does not need Google Play or Google Play services.</p>
+  <p>You can turn a phone from your drawer into a small device just for your codes, or use it on the phone you carry today. The author has checked it on real phones from Android 2.3.4 to 17.</p>
+  <p><small>Version 1.1.3 · Last checked on real phones in December 2026 · This page was updated on 2026-12-27.</small></p>
+  <p><strong><a href="https://github.com/drawerdev/kurakagi/releases/latest">Download APK</a></strong> · <a href="https://github.com/drawerdev/kurakagi">Source code</a> · <a href="../ja/kurakagi/index.html" hreflang="ja" lang="ja">日本語</a></p>
+</div>
+
+<h2 id="start">Get started</h2>
+<ol>
+  <li>Install the APK. On Android 4.4 and older, download it on a PC or another phone and copy it over. <a href="../install/index.html#old">Step-by-step guide</a></li>
+  <li>On the website or app you want to protect, turn on two-factor authentication and choose "authenticator app". It shows a QR code.</li>
+  <li>In Kurakagi, tap "Scan QR" and point the camera at the code. No camera? Tap "Manual Entry" and type the secret key instead.</li>
+  <li>Type the code Kurakagi shows into the website to finish. Save the recovery codes the website gives you.</li>
+</ol>
+
+<h2>What it does</h2>
+<ul>
+  <li>Shows the current code for each account. Tap a code to copy it.</li>
+  <li>Tap "3-Slot" to also see the previous and next codes, so a phone whose clock is a little off still works.</li>
+  <li>Adds accounts by QR code or by typing the secret key. 6 or 8 digits, SHA-1, SHA-256 or SHA-512.</li>
+  <li>Shows an account's secret key or QR code again, so you can write it on paper or copy it to another device. That screen blocks screenshots.</li>
+  <li>Backs up all accounts to one file, always encrypted with your password.</li>
+  <li>Dark and light themes. English and Japanese.</li>
+</ul>
+
+<h2 id="faq">Common questions</h2>
+
+<h3 id="android-4">Is there an authenticator app for Android 4.4, 4.0 or 2.3?</h3>
+<p>Yes. Kurakagi is made for these versions, down to Android 2.1. The author has checked it on real phones with Android 2.3.4 and 4.0.4. Android 3.x has not been checked, and the oldest version checked is 2.3.4.</p>
+
+<h3 id="no-google-play">My authenticator app does not install on my old phone, or the phone has no Google Play. What can I use?</h3>
+<p>You can use Kurakagi. It is an APK file that you install yourself, and it does not use Google Play or Google Play services. It works with services that let you set up an authenticator app with a standard QR code or a secret key.</p>
+
+<h3 id="offline">Does Kurakagi work without an internet connection?</h3>
+<p>Yes, always. The codes are calculated on the phone from the secret key and the time. The app does not have Android's INTERNET permission, so it works in airplane mode, without a SIM card and without Wi-Fi. The phone's clock has to be right.</p>
+
+<h3 id="services">Which services does it work with?</h3>
+<p>Services that use time-based codes (TOTP) and show a standard QR code or a secret key. Kurakagi does not support counter-based codes (HOTP), codes sent by SMS, or sign-in requests that you approve with a tap.</p>
+
+<h3 id="clock">My old phone's clock is wrong. Will the codes work?</h3>
+<p>Yes, once you correct it. Set the phone's clock, or set an offset in Kurakagi under Settings (±1 or ±10 seconds at a time). If the clock is only a little off, tap "3-Slot" and use the previous or next code.</p>
+
+<h3 id="move">Can I move my accounts from Google Authenticator?</h3>
+<p>Not with its export QR code: that is a different format, and Kurakagi cannot read it. Set up two-factor authentication again on each service and scan the new QR code with Kurakagi. To use the same account on two phones, scan the same QR code with both before you finish.</p>
+
+<h3 id="backup">What happens if the old phone breaks?</h3>
+<p>You need a copy you made earlier, so make one on the first day. Write each secret key on paper, or make an encrypted backup file in Settings and keep it on another device. Also keep the recovery codes from each service. The encrypted backup has not been checked on a real Android 2.x phone yet, so use paper there.</p>
+
+<h3 id="safe">Is it safe to keep two-factor keys on an old phone?</h3>
+<p>It depends on who can hold the phone. Kurakagi never uses the network, so the app itself cannot leak your keys online. But the keys on the phone are not encrypted, because old Android has no safe place to keep a key, and Kurakagi has no passcode of its own. Someone with the unlocked phone, or a rooted phone, can read them. Old phones also no longer get security updates. Set a screen lock, keep the phone off the network and use it only for codes. <a href="https://github.com/drawerdev/kurakagi#security-what-kurakagi-protects-and-what-it-cannot">Details</a></p>
+
+<h3 id="new-phones">Does it also work on new Android phones?</h3>
+<p>Yes. The same APK runs on new phones; the author has checked it on a Google Pixel 6 with Android 17.</p>
+
+<h3 id="free">Is Kurakagi free?</h3>
+<p>Yes. There are no ads, no tracking and no in-app purchases, and the source code is public under GPL-3.0-or-later.</p>
+
+<h3 id="tested">Which phones has Kurakagi been tested on?</h3>
+<p>As of December 2026, on real phones: Sony Ericsson Xperia arc (Android 2.3.4), Sony Xperia acro HD (4.0.4), Vodafone VFD 200 (5.1), Sony Xperia Z5 Compact (7.0), Xperia X Compact (8.0) and Google Pixel 6 (17). On a Sony Xperia XZ2 Premium (10), only that it installs and starts. What was checked differs by phone. <a href="https://github.com/drawerdev/kurakagi#tested-by-the-author">Full table</a></p>
+
+<h2 id="download">Download and check</h2>
+<p>Get the APK from the GitHub Releases page: <strong><a href="https://github.com/drawerdev/kurakagi/releases/latest">Download Kurakagi 1.1.3</a></strong>. Copies from anywhere else may be fake.</p>
+<p>On Android 2.x–4.x, download it on a PC or another phone, then copy it over. <a href="../install/index.html#old">Step-by-step guide</a></p>
+<div class="table-box">
+<table>
+  <tr><th>Version</th><th>APK SHA-256</th><th>Signing certificate SHA-256</th></tr>
+  <tr><td>1.1.3</td><td class="hash">6fdad5fc397c7818312f10c975c9e8665f547462a8d67aae9121b111c009f248</td><td class="hash">785ca5e499ee32482fc2f1eeee91b086311bad222e82c8a05ef52cac5e4f98a4</td></tr>
+</table>
+</div>
+<p>How to check the SHA-256: <a href="../safe/index.html#verify">Check the SHA-256 on a PC</a></p>
+
+<h2 id="report">Report a problem</h2>
+<p>Tap "Copy error report" in Settings → About, then open an issue at <a href="https://github.com/drawerdev/kurakagi/issues">github.com/drawerdev/kurakagi/issues</a> and paste it. The report has only the app version, the Android version and the device model. Never paste a secret key, a QR code or an account name. No GitHub account? Use the <a href="../r/index.html">report form</a>. Did it run on your phone? Please tell us the same way.</p>
+
+<div class="foot">
+  <p class="foot-nav">
+    <a href="../index.html#apps">Apps</a>
+    <a href="../install/index.html">How to install</a>
+    <a href="../safe/index.html">Staying safe</a>
+    <a href="../about/index.html">About the author</a>
+  </p>
+  <p>drawerdev · <a href="../ja/kurakagi/index.html" hreflang="ja" lang="ja">日本語</a></p>
+  <p>I use AI in development.</p>
+</div>
+
+</div>
+</body>
+</html>
