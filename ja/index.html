@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>drawerdev — 古い Android でも、新しい Android でも。軽いアプリ</title>
-<meta name="description" content="古い Android でも、新しい Android でも使える軽いアプリ。音楽プレイヤー Mataoto、2 段階認証 Kurakagi、AI チャット HauntChat。広告・追跡なし。">
+<meta name="description" content="古い Android でも、新しい Android でも使える軽いアプリ。音楽プレイヤー Mataoto、2 段階認証 Kurakagi、AI チャット HauntChat、地図 TrailPocket。広告・追跡なし。">
 <link rel="stylesheet" href="../style.css">
 <link rel="alternate" hreflang="en" href="https://drawerdev.github.io/">
 <link rel="alternate" hreflang="ja" href="https://drawerdev.github.io/ja/">
@@ -62,13 +62,14 @@
   <select id="ver">
     <option value="">選んでください</option>
     <option value="1">2.1・2.2</option>
-    <option value="2">2.3〜4.4</option>
-    <option value="3">5.0〜14</option>
-    <option value="4">15〜17</option>
+    <option value="2">2.3〜4.3</option>
+    <option value="3">4.4</option>
+    <option value="4">5.0〜14</option>
+    <option value="5">15〜17</option>
   </select>
 </p>
 <div class="cards">
-  <div class="slot"><div class="card" id="mataoto" data-ok="1234">
+  <div class="slot"><div class="card" id="mataoto" data-ok="12345">
     <div class="card-head">
       <img src="../img/icon-mataoto.png" width="48" height="48" alt="">
       <h3>音楽を聴く</h3>
@@ -84,11 +85,11 @@
     <p class="range">Android 2.1〜17</p>
     <div class="get">
       <p>4.4 以前の端末や、軽さ優先なら Lite。</p>
-      <div class="pick" data-ok="34">
+      <div class="pick" data-ok="45">
         <a class="btn btn-get" href="https://github.com/drawerdev/mataoto/releases/latest">Mataoto を入手（5.0〜17、2.6MB）</a>
         <span class="no">この版には入りません</span>
       </div>
-      <div class="pick" data-ok="123" id="mataotolite">
+      <div class="pick" data-ok="1234" id="mataotolite">
         <a class="btn btn-get" href="https://github.com/drawerdev/mataotolite/releases/latest">Lite を入手（2.1〜14、0.2MB）</a>
         <span class="no">この版には入りません</span>
       </div>
@@ -96,7 +97,7 @@
     <p class="more"><a href="https://mataoto.netlify.app/">詳しく</a></p>
     <p class="no">この版には入りません</p>
   </div></div>
-  <div class="slot"><div class="card" id="kurakagi" data-ok="1234">
+  <div class="slot"><div class="card" id="kurakagi" data-ok="12345">
     <div class="card-head">
       <img src="../img/icon-kurakagi.png" width="48" height="48" alt="">
       <h3>2 段階認証のコードを出す</h3>
@@ -116,7 +117,7 @@
     <p class="more"><a href="kurakagi/index.html">詳しく</a></p>
     <p class="no">この版には入りません</p>
   </div></div>
-  <div class="slot"><div class="card" id="hauntchat" data-ok="234">
+  <div class="slot"><div class="card" id="hauntchat" data-ok="2345">
     <div class="card-head">
       <img src="../img/icon-hauntchat.png" width="48" height="48" alt="">
       <h3>AI と話す</h3>
@@ -136,17 +137,38 @@
     <p class="more"><a href="hauntchat/index.html">詳しく</a></p>
     <p class="no">この版には入りません</p>
   </div></div>
+  <div class="slot"><div class="card" id="trailpocket" data-ok="345">
+    <div class="card-head">
+      <img src="../img/icon-trailpocket.png" width="48" height="48" alt="">
+      <h3>通信なしで地図を見る</h3>
+      <p class="app-name">TrailPocket</p>
+    </div>
+    <p class="card-shot"><img src="../img/top-trailpocket-ja.jpg" width="180" height="308" alt="TrailPocket の画面"></p>
+    <p>通信しない地図。検索と、徒歩・自転車の道案内も。</p>
+    <ul class="good">
+      <li>電波の無い所でも、地図・検索・道案内が使える</li>
+      <li>曲がる所を、画面と音声で案内</li>
+      <li>日本の地図は県ごと。要る分だけ入れる</li>
+    </ul>
+    <p class="range">Android 4.4〜17 · 0.7MB</p>
+    <div class="get">
+      <a class="btn btn-get" href="https://github.com/drawerdev/trailpocket/releases/latest">TrailPocket を入手</a>
+    </div>
+    <p class="more"><a href="https://github.com/drawerdev/trailpocket">詳しく</a></p>
+    <p class="no">この版には入りません</p>
+  </div></div>
 </div>
 
 <details class="versions">
 <summary>Android の版ごとの一覧</summary>
 <div class="table-box">
 <table>
-  <tr><th>Android</th><th>音楽</th><th>2 段階認証</th><th>AI チャット</th></tr>
-  <tr><td>2.1・2.2</td><td>Mataoto Lite</td><td>Kurakagi</td><td>—</td></tr>
-  <tr><td>2.3〜4.4</td><td>Mataoto Lite</td><td>Kurakagi</td><td>HauntChat</td></tr>
-  <tr><td>5.0〜14</td><td>Mataoto（重いときは Lite）</td><td>Kurakagi</td><td>HauntChat</td></tr>
-  <tr><td>15〜17</td><td>Mataoto</td><td>Kurakagi</td><td>HauntChat</td></tr>
+  <tr><th>Android</th><th>音楽</th><th>2 段階認証</th><th>AI チャット</th><th>地図</th></tr>
+  <tr><td>2.1・2.2</td><td>Mataoto Lite</td><td>Kurakagi</td><td>—</td><td>—</td></tr>
+  <tr><td>2.3〜4.3</td><td>Mataoto Lite</td><td>Kurakagi</td><td>HauntChat</td><td>—</td></tr>
+  <tr><td>4.4</td><td>Mataoto Lite</td><td>Kurakagi</td><td>HauntChat</td><td>TrailPocket</td></tr>
+  <tr><td>5.0〜14</td><td>Mataoto（重いときは Lite）</td><td>Kurakagi</td><td>HauntChat</td><td>TrailPocket</td></tr>
+  <tr><td>15〜17</td><td>Mataoto</td><td>Kurakagi</td><td>HauntChat</td><td>TrailPocket</td></tr>
 </table>
 </div>
 <p class="note-small">作るときに対象にしている範囲です。実機で確かめた端末は、各アプリのページにあります。</p>
@@ -164,9 +186,9 @@
 <div class="minor">
 <h2 id="report">問題の報告</h2>
 <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSf_zoyWq96qTkPaVP3LHtkUCGloQqXUa2P9kBcE_pbT9mfy3Q/viewform">報告のフォーム</a>（全アプリ共通で、GitHub のアカウントは要りません）か、GitHub の issues に書いてください:</p>
-<p><a class="tap" href="https://github.com/drawerdev/mataoto/issues">Mataoto</a>・<a class="tap" href="https://github.com/drawerdev/mataotolite/issues">Mataoto Lite</a>・<a class="tap" href="https://github.com/drawerdev/kurakagi/issues">Kurakagi</a>・<a class="tap" href="https://github.com/drawerdev/hauntchat/issues">HauntChat</a></p>
+<p><a class="tap" href="https://github.com/drawerdev/mataoto/issues">Mataoto</a>・<a class="tap" href="https://github.com/drawerdev/mataotolite/issues">Mataoto Lite</a>・<a class="tap" href="https://github.com/drawerdev/kurakagi/issues">Kurakagi</a>・<a class="tap" href="https://github.com/drawerdev/hauntchat/issues">HauntChat</a>・<a class="tap" href="https://github.com/drawerdev/trailpocket/issues">TrailPocket</a></p>
 <p>Android 4.4 以前では、フォームが開けないことがあります。そのときは、別のスマホか PC で <a href="../r/index.html">drawerdev.github.io/r</a> を開いてください。</p>
-<p>Kurakagi と HauntChat は、「設定 → 情報」に「エラー報告をコピー」があります。それを報告に貼ってください。</p>
+<p>Kurakagi と HauntChat は「設定 → 情報」に、TrailPocket は設定の一番下に、「エラー報告をコピー」があります。それを報告に貼ってください。</p>
 <p>返事は GitHub かこのサイトでします。メールではしません。</p>
 
 <h2 id="support">支援</h2>

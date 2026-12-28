@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>drawerdev — Apps for old Android phones — and new ones</title>
-<meta name="description" content="Light apps for old and new Android phones: Mataoto (music player), Kurakagi (two-factor codes) and HauntChat (AI chat). No ads, no tracking.">
+<meta name="description" content="Light apps for old and new Android phones: Mataoto (music player), Kurakagi (two-factor codes), HauntChat (AI chat) and TrailPocket (offline map). No ads, no tracking.">
 <link rel="stylesheet" href="style.css">
 <link rel="alternate" hreflang="en" href="https://drawerdev.github.io/">
 <link rel="alternate" hreflang="ja" href="https://drawerdev.github.io/ja/">
@@ -62,13 +62,14 @@
   <select id="ver">
     <option value="">Choose one</option>
     <option value="1">2.1 – 2.2</option>
-    <option value="2">2.3 – 4.4</option>
-    <option value="3">5.0 – 14</option>
-    <option value="4">15–17</option>
+    <option value="2">2.3 – 4.3</option>
+    <option value="3">4.4</option>
+    <option value="4">5.0 – 14</option>
+    <option value="5">15–17</option>
   </select>
 </p>
 <div class="cards">
-  <div class="slot"><div class="card" id="mataoto" data-ok="1234">
+  <div class="slot"><div class="card" id="mataoto" data-ok="12345">
     <div class="card-head">
       <img src="img/icon-mataoto.png" width="48" height="48" alt="">
       <h3>Listen to music</h3>
@@ -84,11 +85,11 @@
     <p class="range">Android 2.1–17</p>
     <div class="get">
       <p>For Android 4.4 and older, or if you want it lighter, choose Lite.</p>
-      <div class="pick" data-ok="34">
+      <div class="pick" data-ok="45">
         <a class="btn btn-get" href="https://github.com/drawerdev/mataoto/releases/latest">Get Mataoto (5.0–17, 2.6 MB)</a>
         <span class="no">Does not install on this version</span>
       </div>
-      <div class="pick" data-ok="123" id="mataotolite">
+      <div class="pick" data-ok="1234" id="mataotolite">
         <a class="btn btn-get" href="https://github.com/drawerdev/mataotolite/releases/latest">Get Lite (2.1–14, 0.2 MB)</a>
         <span class="no">Does not install on this version</span>
       </div>
@@ -96,7 +97,7 @@
     <p class="more"><a href="https://mataoto.netlify.app/en/">Details</a></p>
     <p class="no">Does not install on this version</p>
   </div></div>
-  <div class="slot"><div class="card" id="kurakagi" data-ok="1234">
+  <div class="slot"><div class="card" id="kurakagi" data-ok="12345">
     <div class="card-head">
       <img src="img/icon-kurakagi.png" width="48" height="48" alt="">
       <h3>Get two-factor codes</h3>
@@ -116,7 +117,7 @@
     <p class="more"><a href="kurakagi/index.html">Details</a></p>
     <p class="no">Does not install on this version</p>
   </div></div>
-  <div class="slot"><div class="card" id="hauntchat" data-ok="234">
+  <div class="slot"><div class="card" id="hauntchat" data-ok="2345">
     <div class="card-head">
       <img src="img/icon-hauntchat.png" width="48" height="48" alt="">
       <h3>Chat with AI</h3>
@@ -136,17 +137,38 @@
     <p class="more"><a href="hauntchat/index.html">Details</a></p>
     <p class="no">Does not install on this version</p>
   </div></div>
+  <div class="slot"><div class="card" id="trailpocket" data-ok="345">
+    <div class="card-head">
+      <img src="img/icon-trailpocket.png" width="48" height="48" alt="">
+      <h3>Use maps offline</h3>
+      <p class="app-name">TrailPocket</p>
+    </div>
+    <p class="card-shot"><img src="img/top-trailpocket-en.jpg" width="180" height="308" alt="TrailPocket screenshot"></p>
+    <p>An offline map with search and walking or cycling routes.</p>
+    <ul class="good">
+      <li>Map, search and directions work with no signal</li>
+      <li>Tells you the turns on screen and by voice</li>
+      <li>Maps for Japan come by prefecture. Load only what you need</li>
+    </ul>
+    <p class="range">Android 4.4–17 · 0.7 MB</p>
+    <div class="get">
+      <a class="btn btn-get" href="https://github.com/drawerdev/trailpocket/releases/latest">Get TrailPocket</a>
+    </div>
+    <p class="more"><a href="https://github.com/drawerdev/trailpocket">Details</a></p>
+    <p class="no">Does not install on this version</p>
+  </div></div>
 </div>
 
 <details class="versions">
 <summary>See the list by Android version</summary>
 <div class="table-box">
 <table>
-  <tr><th>Android</th><th>Music</th><th>Two-factor codes</th><th>AI chat</th></tr>
-  <tr><td>2.1 – 2.2</td><td>Mataoto Lite</td><td>Kurakagi</td><td>—</td></tr>
-  <tr><td>2.3 – 4.4</td><td>Mataoto Lite</td><td>Kurakagi</td><td>HauntChat</td></tr>
-  <tr><td>5.0 – 14</td><td>Mataoto (Lite if it is slow)</td><td>Kurakagi</td><td>HauntChat</td></tr>
-  <tr><td>15–17</td><td>Mataoto</td><td>Kurakagi</td><td>HauntChat</td></tr>
+  <tr><th>Android</th><th>Music</th><th>Two-factor codes</th><th>AI chat</th><th>Maps</th></tr>
+  <tr><td>2.1 – 2.2</td><td>Mataoto Lite</td><td>Kurakagi</td><td>—</td><td>—</td></tr>
+  <tr><td>2.3 – 4.3</td><td>Mataoto Lite</td><td>Kurakagi</td><td>HauntChat</td><td>—</td></tr>
+  <tr><td>4.4</td><td>Mataoto Lite</td><td>Kurakagi</td><td>HauntChat</td><td>TrailPocket</td></tr>
+  <tr><td>5.0 – 14</td><td>Mataoto (Lite if it is slow)</td><td>Kurakagi</td><td>HauntChat</td><td>TrailPocket</td></tr>
+  <tr><td>15–17</td><td>Mataoto</td><td>Kurakagi</td><td>HauntChat</td><td>TrailPocket</td></tr>
 </table>
 </div>
 <p class="note-small">These are the versions the apps are designed for. Each app’s page lists the phones tested on real hardware.</p>
@@ -164,9 +186,9 @@
 <div class="minor">
 <h2 id="report">Report a problem</h2>
 <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSf_zoyWq96qTkPaVP3LHtkUCGloQqXUa2P9kBcE_pbT9mfy3Q/viewform">Use the report form</a> (it works for all apps and needs no GitHub account) or open an issue on GitHub:</p>
-<p><a class="tap" href="https://github.com/drawerdev/mataoto/issues">Mataoto</a>, <a class="tap" href="https://github.com/drawerdev/mataotolite/issues">Mataoto Lite</a>, <a class="tap" href="https://github.com/drawerdev/kurakagi/issues">Kurakagi</a>, <a class="tap" href="https://github.com/drawerdev/hauntchat/issues">HauntChat</a></p>
+<p><a class="tap" href="https://github.com/drawerdev/mataoto/issues">Mataoto</a>, <a class="tap" href="https://github.com/drawerdev/mataotolite/issues">Mataoto Lite</a>, <a class="tap" href="https://github.com/drawerdev/kurakagi/issues">Kurakagi</a>, <a class="tap" href="https://github.com/drawerdev/hauntchat/issues">HauntChat</a>, <a class="tap" href="https://github.com/drawerdev/trailpocket/issues">TrailPocket</a></p>
 <p>On Android 4.4 and older, the form may not open. Open <a href="r/index.html">drawerdev.github.io/r</a> on another phone or a PC instead.</p>
-<p>Kurakagi and HauntChat have <em>Copy error report</em> in <em>Settings → About</em>. Paste it into your report.</p>
+<p>Kurakagi and HauntChat have <em>Copy error report</em> in <em>Settings → About</em>; TrailPocket has it at the bottom of <em>Settings</em>. Paste it into your report.</p>
 <p>Replies come on GitHub or on this site, not by email.</p>
 
 <h2 id="support">Support</h2>

@@ -219,7 +219,7 @@ body.home { color: #1c2430; font-family: system-ui, sans-serif; }
 /* Pick by phone */
 .picker select { font-size: 1em; min-height: 44px; margin-top: 4px; max-width: 100%; }
 
-/* App cards: 1 column, 2 from 640px, 3 from 960px */
+/* App cards: 1 column, 2 from 640px */
 .cards { margin: 0 -8px; font-size: 0; }
 .slot {
   -webkit-box-sizing: border-box;
@@ -259,9 +259,6 @@ body.home { color: #1c2430; font-family: system-ui, sans-serif; }
 .more a { display: inline-block; line-height: 44px; padding: 0 16px; }
 @media (min-width: 640px) {
   .slot { display: inline-block; width: 50%; }
-}
-@media (min-width: 960px) {
-  .slot { width: 33.33%; }
 }
 /* Equal heights and aligned buttons where flexbox works */
 @media (min-width: 640px) {
