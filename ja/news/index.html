@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>更新情報 — drawerdev のアプリ</title>
+<meta name="description" content="Mataoto・Kurakagi・HauntChat・HopHutch・TrailPocket の新しい版と変わった所">
+<link rel="canonical" href="https://drawerdev.github.io/ja/news/">
+<link rel="stylesheet" href="../../style.css">
+<link rel="alternate" hreflang="en" href="https://drawerdev.github.io/news/">
+<link rel="alternate" hreflang="ja" href="https://drawerdev.github.io/ja/news/">
+<link rel="alternate" hreflang="x-default" href="https://drawerdev.github.io/news/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="更新情報 — drawerdev のアプリ">
+<meta property="og:description" content="Mataoto・Kurakagi・HauntChat・HopHutch・TrailPocket の新しい版と変わった所">
+<meta property="og:url" content="https://drawerdev.github.io/ja/news/">
+<meta property="og:locale" content="ja_JP">
+</head>
+<body class="home doc">
+
+<div class="header">
+  <div class="wrap">
+    <a class="name" href="../index.html">drawerdev</a>
+    <div class="nav">
+    <a href="../index.html#apps">アプリ</a>
+    <a href="../install/index.html">入れ方</a>
+    <a href="../safe/index.html">安全に使うために</a>
+    <a href="../about/index.html">作者について</a>
+    <span class="lang"><a href="../../news/index.html" hreflang="en" lang="en">English</a> | <strong>日本語</strong></span>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+<div class="lead">
+  <h1>更新情報</h1>
+  <p>新しい版が出たら、ここに書きます。</p>
+  <p><strong>知らせを受け取る</strong><br>アプリは、新しい版が出ても自分からは知らせません。このページをブックマークしてください。GitHub のアカウントがあれば、各アプリのページの「Watch → Custom → Releases」で知らせが届きます。</p>
+</div>
+
+<h2 id="2026-12">2026 年 12 月</h2>
+
+<h3 id="hophutch-1.1.0">HopHutch 1.1.0 — 2026-12-31</h3>
+<ul>
+  <li>名前が PocketHop から HopHutch になりました。1.0.0 に上書きで入れれば、設定は残ります。</li>
+  <li>Android 4.1 以上（4.1.1 を除く）では、2 台とも 1.1.0 なら、アプリどうしの通信を暗号化します。</li>
+  <li>相手の QR を読むと、送り先がその端末であることを確かめます。0 バイトのファイルがアプリどうしで届かないなどの不具合も直しました。</li>
+</ul>
+<p><a href="https://github.com/drawerdev/hophutch/releases/tag/v1.1.0">この版の詳細</a></p>
+
+<h3 id="hophutch-1.0.0">HopHutch 1.0.0（当時の名前は PocketHop） — 2026-12-30</h3>
+<ul>
+  <li>最初の公開版です。同じ Wi-Fi の端末どうしで、ファイルと文字を送れます。Android 2.3〜17。</li>
+  <li>相手にアプリが無くても、ブラウザで使えます。</li>
+</ul>
+<p><a href="https://github.com/drawerdev/hophutch/releases/tag/v1.0.0">この版の詳細</a></p>
+
+<h3 id="trailpocket-0.1.0">TrailPocket 0.1.0 — 2026-12-27</h3>
+<ul>
+  <li>最初の公開版です。通信しない地図で、検索と、徒歩・自転車の道案内ができます。Android 4.4〜17。</li>
+  <li>地図は入っていません。地図データの画面から入手して、取り込んでください。</li>
+</ul>
+<p><a href="https://github.com/drawerdev/trailpocket/releases/tag/v0.1.0">この版の詳細</a></p>
+
+<h3 id="hauntchat-0.3.0">HauntChat 0.3.0 — 2026-12-26</h3>
+<ul>
+  <li>右上のボタンが「新しい会話」になりました。設定は、サイドバーの中です。</li>
+  <li>会話の画面を横にスワイプして、サイドバーを開け閉めできます。</li>
+</ul>
+<p><a href="https://github.com/drawerdev/hauntchat/releases/tag/v0.3.0">この版の詳細</a></p>
+
+<h3 id="hauntchat-0.2.1">HauntChat 0.2.1 — 2026-12-26</h3>
+<ul>
+  <li>Ollama の返事が、正常でもエラーと表示される問題を直しました。</li>
+  <li>接続が切れて途中で終わった返事に印が付き、「続きから」で続けられます。</li>
+</ul>
+<p><a href="https://github.com/drawerdev/hauntchat/releases/tag/v0.2.1">この版の詳細</a></p>
+
+<h3 id="mataoto-1.0.0-beta.3">Mataoto 1.0.0-beta.3 — 2026-12-26</h3>
+<ul>
+  <li>ページを横に送るときの引っかかりを減らしました。</li>
+  <li>ミニプレーヤーと卓上画面を作り直しました。</li>
+</ul>
+<p><a href="https://github.com/drawerdev/mataoto/releases/tag/v1.0.0-beta.3">この版の詳細</a></p>
+
+<h3 id="kurakagi-1.1.3">Kurakagi 1.1.3 — 2026-12-23</h3>
+<ul>
+  <li>回数式（HOTP）の QR コードは、理由を知らせて断るようにしました。前の版で登録した物は使えないので、削除してください。</li>
+  <li>アイコンを新しくしました。</li>
+</ul>
+<p><a href="https://github.com/drawerdev/kurakagi/releases/tag/v1.1.3">この版の詳細</a></p>
+
+<h3 id="mataotolite-1.1.0">Mataoto Lite 1.1.0 — 2026-12-23</h3>
+<ul>
+  <li>ミニプレーヤーと卓上画面を作り直し、CD の回り方をなめらかにしました。</li>
+  <li>一時停止中に曲を送ると、通知に前の曲が残る不具合を直しました。</li>
+</ul>
+<p><a href="https://github.com/drawerdev/mataotolite/releases/tag/v1.1.0">この版の詳細</a></p>
+
+<h3 id="hauntchat-0.2.0">HauntChat 0.2.0 — 2026-12-22</h3>
+<ul>
+  <li>Android 5.0 以降は、OpenRouter にログインするだけで、無料のモデルと会話できます。</li>
+  <li>Android 4.4 以前と BlackBerry 10 では、別の機器で無料のキーを取る方法を案内します。</li>
+</ul>
+<p><a href="https://github.com/drawerdev/hauntchat/releases/tag/v0.2.0">この版の詳細</a></p>
+
+<h3 id="kurakagi-1.1.2">Kurakagi 1.1.2 — 2026-12-15</h3>
+<ul>
+  <li>保存したアカウントが壊れたあとに 1 件足すと、残りが消える不具合を直しました。更新をおすすめします。</li>
+  <li>一覧の控えを端末の中に置き、壊れたときは控えから戻します。</li>
+</ul>
+<p><a href="https://github.com/drawerdev/kurakagi/releases/tag/v1.1.2">この版の詳細</a></p>
+
+<h3 id="hauntchat-0.1.2">HauntChat 0.1.2 — 2026-12-14</h3>
+<ul>
+  <li>BlackBerry 10（BlackBerry Classic）で動くことを確かめ、この端末での起動を速くしました。</li>
+  <li>返事の失敗を減らしました。</li>
+</ul>
+<p><a href="https://github.com/drawerdev/hauntchat/releases/tag/v0.1.2">この版の詳細</a></p>
+
+<h3 id="hauntchat-0.1.1">HauntChat 0.1.1 — 2026-12-07</h3>
+<ul>
+  <li>Android 2.3 の実機で見つけた所を直しました。</li>
+  <li>返事の途中で接続が切れたとき、そのことを知らせ、届いた文は残します。</li>
+</ul>
+<p><a href="https://github.com/drawerdev/hauntchat/releases/tag/v0.1.1">この版の詳細</a></p>
+
+<h3 id="kurakagi-1.1.1">Kurakagi 1.1.1 — 2026-12-07</h3>
+<ul>
+  <li>アカウントが無いときの文が、幅の狭い画面で切れ端だけ次の行に残らないようにしました。</li>
+</ul>
+<p><a href="https://github.com/drawerdev/kurakagi/releases/tag/v1.1.1">この版の詳細</a></p>
+
+<h3 id="mataotolite-1.0.1">Mataoto Lite 1.0.1 — 2026-12-07</h3>
+<ul>
+  <li>Android 2.x の不具合を直しました（画面の端の暗い帯、空の四角になる印など）。</li>
+  <li>アイコンを新しくしました。</li>
+</ul>
+<p><a href="https://github.com/drawerdev/mataotolite/releases/tag/v1.0.1">この版の詳細</a></p>
+
+<h3 id="hauntchat-0.1.0">HauntChat 0.1.0 — 2026-12-05</h3>
+<ul>
+  <li>最初の公開版です。古い Android のための AI チャットで、Android 2.3〜17 に入ります。</li>
+</ul>
+<p><a href="https://github.com/drawerdev/hauntchat/releases/tag/v0.1.0">この版の詳細</a></p>
+
+<h3 id="mataoto-1.0.0-beta.2">Mataoto 1.0.0-beta.2 — 2026-12-05</h3>
+<ul>
+  <li>プレイリストと時計の画面を足し、起動時に落ちる不具合などを直しました。</li>
+  <li>ソースコードを公開しました。</li>
+</ul>
+<p><a href="https://github.com/drawerdev/mataoto/releases/tag/v1.0.0-beta.2">この版の詳細</a></p>
+
+<h2 id="older">それより前の版</h2>
+<p>それより前の版は、各アプリの Releases にあります。</p>
+<p><a class="tap" href="https://github.com/drawerdev/mataoto/releases">Mataoto</a>・<a class="tap" href="https://github.com/drawerdev/mataotolite/releases">Mataoto Lite</a>・<a class="tap" href="https://github.com/drawerdev/kurakagi/releases">Kurakagi</a>・<a class="tap" href="https://github.com/drawerdev/hauntchat/releases">HauntChat</a>・<a class="tap" href="https://github.com/drawerdev/hophutch/releases">HopHutch</a>・<a class="tap" href="https://github.com/drawerdev/trailpocket/releases">TrailPocket</a></p>
+
+<div class="foot">
+  <p class="foot-nav">
+    <a href="../index.html#apps">アプリ</a>
+    <a href="../install/index.html">入れ方</a>
+    <a href="../safe/index.html">安全に使うために</a>
+    <a href="../about/index.html">作者について</a>
+    <a href="../news/index.html">更新情報</a>
+  </p>
+  <p>drawerdev · <a href="../../news/index.html" hreflang="en" lang="en">English</a></p>
+  <p>開発に AI を使っています。</p>
+</div>
+
+</div>
+</body>
+</html>

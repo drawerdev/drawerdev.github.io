@@ -13,6 +13,10 @@ The website for drawerdev, who makes light apps for old and new Android phones. 
 | `ja/hauntchat/index.html` | Japanese page for HauntChat |
 | `kurakagi/index.html` | English page for Kurakagi |
 | `ja/kurakagi/index.html` | Japanese page for Kurakagi |
+| `hophutch/index.html` | English page for HopHutch |
+| `ja/hophutch/index.html` | Japanese page for HopHutch |
+| `news/index.html` | English page: new versions and what changed |
+| `ja/news/index.html` | Japanese page: new versions and what changed |
 | `install/index.html` | English page: how to install |
 | `ja/install/index.html` | Japanese page: how to install |
 | `safe/index.html` | English page: official sources, checksums, network use |
@@ -36,6 +40,8 @@ The website for drawerdev, who makes light apps for old and new Android phones. 
 ## When an app is released
 
 Update the cards, the version table and the report links on the top page, the SHA-256 and network tables on the safety page, the about page, and the page descriptions, in both languages. Take the SHA-256 and certificate values from the real APK.
+
+Also update the What's new pages, the "Latest" line on the top page, and the app's own page (version, SHA-256, date), in both languages.
 
 Write Android ranges with both ends (`Android 2.1–17` / `Android 2.1〜17`), not `2.1+`. When a new Android version is out and tested, update the upper end everywhere: search for `17`.
 
